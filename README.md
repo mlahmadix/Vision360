@@ -1,0 +1,18 @@
+# Vision360
+
+Dessins animés courts. Série principale : **Bipo**.
+
+| Ép. | Titre | Date | Sujet | Vidéo | YouTube |
+|---|---|---|---|---|---|
+| 1 | Bipo a volé la Lune | 2026-12-26 | Bipo vole la Lune (lance-pierre) ; la Lune est triste | à ajouter | [voir](https://www.youtube.com/shorts/cXRsyH25J8I) |
+| 2 | Il a voulu attraper le Soleil | 2026-12-26 | Bipo veut attraper le Soleil | à ajouter | [voir](https://www.youtube.com/shorts/SlDGvpNGGNg) |
+| 3 | Qui a volé l'étoile de Bipo ? | 2026-12-27 | Enquête : l'étoile de Bipo a disparu ; on y voit le loup et le monstre turquoise | à ajouter | [voir](https://www.youtube.com/shorts/KkNVUchSnH4) |
+| 4 | Qui a croqué la Lune ? | 2026-12-27 | Enquête : la Lune a été croquée | [fichier](videos/bipo-ep4-qui-a-croque-la-lune.mp4) | [voir](https://www.youtube.com/shorts/jg5VbDKrRRQ) |
+
+Hors série : [Ton frigo à 3h du mat](videos/ton-frigo-a-3h-du-mat.mp4) ([YouTube](https://www.youtube.com/shorts/cKuKHg8unps)), sources dans `autres/frigo`.
+
+- Mode d'emploi : `bipo/GUIDE.md`
+- Sujets à venir : `bipo/idees.md`
+- Scripts : `bipo/episodes/epNN/repliques.py`
+
+Voix de synthèse : Piper, données SIWIS (CC BY 4.0) et UPMC (CC BY-SA 4.0).

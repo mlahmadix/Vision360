@@ -1,6 +1,6 @@
 [
- {"ep":1,"titre":"Bipo a volé la Lune","date":"2026-12-26","youtube":"cXRsyH25J8I","tiktok":"non_concerne","statut":"publie"},
- {"ep":2,"titre":"Il a voulu attraper le Soleil","date":"2026-12-26","youtube":"SlDGvpNGGNg","tiktok":"non_concerne","statut":"publie"},
- {"ep":3,"titre":"Qui a volé l'étoile de Bipo ?","date":"2026-12-27","youtube":"KkNVUchSnH4","tiktok":"non_concerne","statut":"publie"},
- {"ep":4,"titre":"Qui a croqué la Lune ?","date":"2026-12-27","youtube":"jg5VbDKrRRQ","tiktok":"publie","statut":"publie","video":"videos/bipo-ep4-qui-a-croque-la-lune.mp4","coupable":"Bipo (plus de batterie)","indice":"poussière de Lune sur son écran","fin":"la Lune est réparée avec du gruyère, la souris saute dessus"}
+ {"ep": 1, "titre": "Bipo a volé la Lune", "date": "2026-12-26", "youtube": "cXRsyH25J8I", "tiktok": "non_concerne", "statut": "publie", "sujet": "Bipo vole la Lune (lance-pierre) ; la Lune est triste", "video": null, "note": "histoire complète à demander au propriétaire"},
+ {"ep": 2, "titre": "Il a voulu attraper le Soleil", "date": "2026-12-26", "youtube": "SlDGvpNGGNg", "tiktok": "non_concerne", "statut": "publie", "sujet": "Bipo veut attraper le Soleil", "video": null, "note": "histoire complète à demander au propriétaire"},
+ {"ep": 3, "titre": "Qui a volé l'étoile de Bipo ?", "date": "2026-12-27", "youtube": "KkNVUchSnH4", "tiktok": "non_concerne", "statut": "publie", "sujet": "Enquête : l'étoile de Bipo a disparu ; on y voit le loup et le monstre turquoise", "video": null, "note": "coupable et fin à demander au propriétaire"},
+ {"ep": 4, "titre": "Qui a croqué la Lune ?", "date": "2026-12-27", "youtube": "jg5VbDKrRRQ", "tiktok": "publie", "statut": "publie", "video": "videos/bipo-ep4-qui-a-croque-la-lune.mp4", "coupable": "Bipo (plus de batterie)", "indice": "poussière de Lune sur son écran", "fin": "la Lune est réparée avec du gruyère, la souris saute dessus", "sujet": "Enquête : la Lune a été croquée", "lieu": "prairie et forêt, la nuit", "suspects": ["souris", "hibou", "monstre"], "script": "bipo/episodes/ep04/repliques.py"}
 ]

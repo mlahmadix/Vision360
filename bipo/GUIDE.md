@@ -1,5 +1,11 @@
 # Bipo : mode d'emploi d'un épisode
 
+## Économiser les tokens (à respecter)
+- Lire seulement : ce guide, `config.json`, `episodes.json`, `idees.md`, puis les 4 fichiers de l'épisode le plus récent.
+- NE PAS lire `moteur.py`, `sonlib.py`, `voix.py`, `autres/` ni les anciens épisodes. Pour un détail : `grep -n -A20 "^def souris" bipo/moteur.py`.
+- Regrouper les images de contrôle en une seule planche, 2 contrôles visuels au plus si tout va bien.
+- Pas de recherche web, sauf besoin réel.
+
 Short vertical 1080x1920, 30 i/s, 45 à 60 s, en français, sous-titres intégrés. Public familial : rien de violent, de médical, de politique, aucune vraie personne, marque ou personnage existant. Aucune copie d'une autre chaîne.
 
 ## Recette
@@ -10,7 +16,7 @@ Short vertical 1080x1920, 30 i/s, 45 à 60 s, en français, sous-titres intégr�
 5. **Révélation surprenante mais logique**, puis une dernière blague qui ramène au début (boucle).
 Varier : lieu, coupable (Bipo pas deux fois de suite), type d'indice (image, son, ombre, trace), décor de jour ou de nuit. Répliques de moins de 10 mots.
 
-## Personnages (fonctions dans episodes/ep04/draw.py)
+## Personnages (fonctions dans moteur.py)
 - `bipo` : robot rouge corail, écran bleu nuit, yeux cyan, cœur ; petite voix aiguë. Naïf, sûr de lui, gaffeur.
 - `lune` : grand visage expressif. `souris` : adore le gruyère, peureuse. `hibou` : voit tout, parle peu, blasé.
 - `monstre` : poilu, turquoise, cornes, yeux verts ; gentil, ne mange que de la salade.
@@ -19,9 +25,12 @@ Varier : lieu, coupable (Bipo pas deux fois de suite), type d'indice (image, son
 
 ## Fabrication
 1. `bash bipo/setup.sh`
-2. Copier `episodes/ep04` en `episodes/epNN`. C'est un modèle : réécrire l'histoire, les plans et au moins un décor, ne pas changer seulement les mots.
-   - `voices.py` : répliques (liste L). `python3 voices.py` les crée et affiche ce qu'un logiciel comprend ; `python3 voices.py id1 id2` refait celles qui sont mal comprises. Éviter « elle est carrée » et autres mots avalés.
-   - `tl.py` : chronologie et plans. `draw.py` : décors, plans (`frame`), sous-titres. `son.py` : musique et bruitages originaux (changer la mélodie et le tempo).
+2. Créer `episodes/epNN` avec 4 fichiers, sur le modèle du dernier épisode (nouvelle histoire, au moins un décor neuf) :
+   - `repliques.py` : la liste L. Puis `python3 ../../voix.py` crée les voix et affiche ce qu'un logiciel comprend ; `python3 ../../voix.py id1 id2` refait celles qui sont mal comprises.
+   - `tl.py` : chronologie et plans. Seule la partie entre `def shot` et `END=` change.
+   - `draw.py` : fonction `frame(c,t,kind,name)` avec les plans et les décors propres à l'épisode.
+   - `son.py` : musique et bruitages (changer mélodie, tempo et ambiance).
+   Un personnage ou décor réutilisable s'ajoute à la fin des personnages dans `moteur.py`, avec sa ligne ci-dessous.
 3. **Avant le rendu** : `python3 draw.py still x.png 1.2 5 12 ...` et REGARDER les images de chaque plan. Rien de coupé, sous-titres lisibles (y vers 1450), rien d'important sous y=1560 ni à droite de x=930 entre y=1000 et 1560.
 4. `bash ../../render.sh ../../../videos/bipo-epNN-titre.mp4`, puis regarder une planche d'images de la vidéo finie et vérifier durée et son (-14 LUFS).
 5. Ne pas envoyer dans Git les dossiers v/ et out/ (déjà ignorés).
@@ -31,6 +40,15 @@ Varier : lieu, coupable (Bipo pas deux fois de suite), type d'indice (image, son
 - Description : une phrase d'appel, puis obligatoirement : `Voix de synthèse : Piper, données SIWIS (CC BY 4.0) et UPMC (CC BY-SA 4.0)`
 - Si `made_for_kids` vaut true dans config.json : remplacer tout appel à commenter par « Dis-le à voix haute ! ».
 
-## Idées
-- Ép. 5 : « Qui a mangé la Lune en gruyère ? » Tout accuse la souris, mais elle est innocente.
-- « Qui a éteint le Soleil ? » · « Qui ronfle dans la forêt ? » (enquête aux bruits) · « Qui a mis Bipo à l'envers ? » · « Qui a volé la voix du hibou ? » · « Qui a mangé la salade du monstre ? » · « Qui se cache dans la photo ? »
+## API du moteur (`from moteur import *`)
+c = contexte cairo, t = temps en s, (x,y) = pieds du personnage, s = taille (1 = environ 450 px pour Bipo).
+- `bipo(c,x,y,s,t,mood='ok|det|oh|sad|happy',arm=(g,d) parmi 'down up point hip head',hat=True,lou=False,charge=0..1,look=(x,y),lean=0,dust=False)` (dust = poussière de Lune, indice de l'ép. 4)
+- `souris(c,x,y,s,t,scared=0,bond=0)` `hibou(c,x,y,s,t,look)` `monstre(c,x,y,s,t,look,leaf=True,arm='up|down')` `lune(c,x,y,R,t,mood='sad|happy',patch=0..1)` (la Lune est toujours dessinée croquée ; patch=1 la répare)
+- Décor : `night(c,t)` `stars` `tree(c,x,y,s,couleur)` `spot(c,x,y,a)` `grad(c,y0,y1,rgb1,rgb2)`
+- Texte : `badge(c,texte,y,taille,couleur_hex)` `txt(c,texte,x,y,taille,rgb)` ; sous-titres : `caps(c,t)`
+- Formes : `ell rr poly limb eyes mou glow spark`, `fs(c,rgb,épaisseur)` remplit et trace ; `h('rrggbb')` donne un rgb
+- Mouvement : `ez(x)` doux, `back(x)` rebond, `zoom(c,z,x,y)` ; `mouth(nom,t)` ouvre la bouche avec la voix
+- Son : `mar piz box vib low noise filt`, `add(piste,son,temps,gain,pan)`
+
+## Après l'épisode
+Compléter `episodes.json` (dont sujet, lieu, suspects, script), retirer le sujet de `idees.md`, puis lancer `python3 bipo/index.py` qui met à jour le README.

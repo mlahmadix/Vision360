@@ -1,33 +1,25 @@
 import sherpa_onnx as so, soundfile as sf, subprocess, json, glob, numpy as np
-import os
-T=os.path.expanduser('~/bipo-tts/'); os.makedirs('v',exist_ok=True)
+T='/home/claude/tts/'
 def mk(n):
     d=T+'vits-piper-fr_FR-%s-medium/'%n
     return so.OfflineTts(so.OfflineTtsConfig(model=so.OfflineTtsModelConfig(vits=so.OfflineTtsVitsModelConfig(model=glob.glob(d+'*.onnx')[0],tokens=d+'tokens.txt',data_dir=d+'espeak-ng-data',noise_scale=.75,noise_scale_w=.9),num_threads=2)))
 M={n:mk(n) for n in('upmc','siwis')}
 # id: who,model,sid,pitch,tempo,text
-C={'narr':('upmc',1,.93,.84),'bipo':('upmc',0,1.3,.92),'lune':('siwis',0,1.0,.88),'souris':('siwis',0,1.5,1.0),'hibou':('upmc',0,.86,.8),'monstre':('upmc',1,.74,.82)}
-L=[('n1','narr',"Cette nuit, quelqu'un a croqué la Lune."),
-('l1','lune',"Aïe ! Il me manque un morceau !"),
-('b1','bipo',"Personne ne sort ! L'inspecteur Bipo mène l'enquête !"),
-('n2','narr',"Trois suspects. Un coupable. Et un indice, caché dans l'image."),
-('n3','narr',"Suspect numéro un. La souris."),
-('b2','bipo',"Tu as des miettes jaunes !"),
-('s1','souris',"C'est du gruyère ! Je le jure !"),
-('n4','narr',"Suspect numéro deux. Le hibou."),
-('b3','bipo',"Toi, tu dors jamais la nuit !"),
-('h1','hibou',"J'ai tout vu. Mais la réponse va pas te plaire."),
-('n5','narr',"Suspect numéro trois. Le monstre."),
-('b4','bipo',"Et ce gros ventre, alors ?"),
-('o1','monstre',"Moi ? Je mange que de la salade !"),
-('n6','narr',"Alors, c'est qui, à ton avis ? Tu as trois secondes."),
-('n7','narr',"Regarde bien la trace. Des dents carrées. Comme les dents d'un robot !"),
-('b5','bipo',"Euh... Moi ?"),
-('n8','narr',"Bipo ! Encore toi !"),
-('b6','bipo',"J'avais plus de batterie ! Et la Lune, ça recharge !"),
-('n9','narr',"Alors Bipo a réparé la Lune. Avec du gruyère."),
-('s2','souris',"Du gruyère ? Miam !"),
-('n0','narr',"Oh non.")]
+C={'frigo':('upmc',1,.88,.88),'kevin':('upmc',1,1.08,.78),'carotte':('siwis',0,1.28,1.12),'yaourt':('upmc',1,.8,.8),'fromage':('upmc',1,1.36,.92),'petit':('upmc',0,1.4,.75),'pizza':('upmc',0,1.12,.95)}
+L=[('f1','frigo','Oh non ! Trois heures du matin... Il revient !'),
+('c1','carotte','Il arrive ! Personne ne bouge !'),
+('k1','kevin',"Bon... Il y a rien à manger."),
+('c2','carotte','Comment ça, rien ? Et moi, je suis quoi ? Une décoration ?'),
+('y1','yaourt',"Moi, je suis périmé depuis mars. J'ai vu des choses."),
+('f2','frigo','Mais ça fait dix secondes, frérot ! Tu crois que j\'ai fait les courses ?'),
+('k2','kevin','Rien.'),('k3','kevin','Rien !'),('k4','kevin','Toujours rien.'),
+('f3','frigo','Bon ! Prends le fromage, et va dormir !'),
+('m1','fromage',"Quoi ? Non ! Pas moi ! J'ai une famille !"),
+('p1','petit','Papa ?'),
+('k5','kevin','Bof. Je vais commander une pizza.'),
+('z1','pizza','Salut la famille !'),
+('y2','yaourt',"T'attache pas, petit. Demain matin, elle est plus là."),
+('f4','frigo','Oh non... Il revient !')]
 r=so.OfflineRecognizer.from_whisper(*[glob.glob(T+'sherpa-onnx-whisper-small/*%s.int8.onnx'%k)[0] for k in('encoder','decoder')],tokens=glob.glob(T+'sherpa-onnx-whisper-small/*tokens.txt')[0],language='fr',num_threads=2)
 import re,difflib
 norm=lambda t:re.sub(r"[^a-zàâéèêîôûç0-9 ]"," ",t.lower().replace("trois","3").replace("dix","10")).split()
@@ -42,12 +34,9 @@ def take(i,w,t):
     st=r.create_stream(); st.accept_waveform(sr,np.concatenate([np.zeros(sr//4),y,np.zeros(sr)]).astype('f')); r.decode_stream(st)
     return y,st.result.text,difflib.SequenceMatcher(None,' '.join(norm(t)),' '.join(norm(st.result.text))).ratio()
 out={}
-import sys
-if len(sys.argv)>1: out=json.load(open('v/lines.json'))
 for i,w,t in L:
-    if len(sys.argv)>1 and i not in sys.argv[1:]: continue
     best=None
-    for _ in range(8):
+    for _ in range(6):
         k=take(i,w,t)
         if best is None or k[2]>best[2]: best=k
         if k[2]>.96: break
