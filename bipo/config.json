@@ -1,6 +1,6 @@
 {
   "made_for_kids": false,
-  "heure_publication": "17:00",
+  "heures_publication": ["10:00", "17:00"],
   "fuseau": "Europe/Paris",
   "youtube_compte_windsor": "276725",
   "tiktok_compte_windsor": "_000ViYGvz58iSS1mEsWj-ZOoFzNG_FgTA62",
