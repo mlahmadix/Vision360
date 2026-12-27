@@ -118,6 +118,78 @@
 "vues": 113,
 "likes": 1,
 "commentaires": 0
+},
+{
+"releve": "2026-12-27T20:30",
+"plateforme": "youtube",
+"video": "ep1",
+"vues": 1048,
+"likes": 18,
+"commentaires": 0
+},
+{
+"releve": "2026-12-27T20:30",
+"plateforme": "youtube",
+"video": "ep2",
+"vues": 930,
+"likes": 11,
+"commentaires": 0
+},
+{
+"releve": "2026-12-27T20:30",
+"plateforme": "youtube",
+"video": "ep3",
+"vues": 1124,
+"likes": 18,
+"commentaires": 0
+},
+{
+"releve": "2026-12-27T20:30",
+"plateforme": "youtube",
+"video": "frigo",
+"vues": 1200,
+"likes": 19,
+"commentaires": 0
+},
+{
+"releve": "2026-12-27T20:30",
+"plateforme": "youtube",
+"video": "ep4",
+"vues": 1228,
+"likes": 20,
+"commentaires": 1
+},
+{
+"releve": "2026-12-27T20:30",
+"plateforme": "tiktok",
+"video": "ep4",
+"vues": 235,
+"likes": 7,
+"commentaires": 0
+},
+{
+"releve": "2026-12-27T20:30",
+"plateforme": "tiktok",
+"video": "frigo",
+"vues": 249,
+"likes": 6,
+"commentaires": 0
+},
+{
+"releve": "2026-12-27T20:30",
+"plateforme": "tiktok",
+"video": "ep1",
+"vues": 235,
+"likes": 6,
+"commentaires": 0
+},
+{
+"releve": "2026-12-27T20:30",
+"plateforme": "tiktok",
+"video": "ep2",
+"vues": 242,
+"likes": 4,
+"commentaires": 0
 }
 ]
 }
