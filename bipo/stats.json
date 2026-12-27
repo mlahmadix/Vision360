@@ -1,0 +1,123 @@
+{
+"publication_youtube": {
+"ep1": "2026-12-26T15:12",
+"ep2": "2026-12-26T16:44",
+"frigo": "2026-12-27T12:23",
+"ep3": "2026-12-27T09:46",
+"ep4": "2026-12-27T14:01"
+},
+"releves": [
+{
+"releve": "2026-12-27T14:01",
+"plateforme": "youtube",
+"video": "ep1",
+"vues": 959,
+"likes": 18,
+"commentaires": 0
+},
+{
+"releve": "2026-12-27T14:01",
+"plateforme": "youtube",
+"video": "ep2",
+"vues": 675,
+"likes": 9,
+"commentaires": 0
+},
+{
+"releve": "2026-12-27T14:01",
+"plateforme": "youtube",
+"video": "ep3",
+"vues": 762,
+"likes": 18,
+"commentaires": 0
+},
+{
+"releve": "2026-12-27T14:01",
+"plateforme": "youtube",
+"video": "frigo",
+"vues": 596,
+"likes": 15,
+"commentaires": 0
+},
+{
+"releve": "2026-12-27T14:01",
+"plateforme": "youtube",
+"video": "ep4",
+"vues": 1,
+"likes": 0,
+"commentaires": 0
+},
+{
+"releve": "2026-12-27T15:35",
+"plateforme": "youtube",
+"video": "ep1",
+"vues": 1008,
+"likes": 18,
+"commentaires": 0
+},
+{
+"releve": "2026-12-27T15:35",
+"plateforme": "youtube",
+"video": "ep2",
+"vues": 731,
+"likes": 9,
+"commentaires": 0
+},
+{
+"releve": "2026-12-27T15:35",
+"plateforme": "youtube",
+"video": "ep3",
+"vues": 989,
+"likes": 18,
+"commentaires": 0
+},
+{
+"releve": "2026-12-27T15:35",
+"plateforme": "youtube",
+"video": "frigo",
+"vues": 889,
+"likes": 20,
+"commentaires": 0
+},
+{
+"releve": "2026-12-27T15:35",
+"plateforme": "youtube",
+"video": "ep4",
+"vues": 549,
+"likes": 15,
+"commentaires": 1
+},
+{
+"releve": "2026-12-27T15:35",
+"plateforme": "tiktok",
+"video": "ep1",
+"vues": 235,
+"likes": 6,
+"commentaires": 0
+},
+{
+"releve": "2026-12-27T15:35",
+"plateforme": "tiktok",
+"video": "ep2",
+"vues": 242,
+"likes": 4,
+"commentaires": 0
+},
+{
+"releve": "2026-12-27T15:35",
+"plateforme": "tiktok",
+"video": "frigo",
+"vues": 155,
+"likes": 3,
+"commentaires": 0
+},
+{
+"releve": "2026-12-27T15:35",
+"plateforme": "tiktok",
+"video": "ep4",
+"vues": 113,
+"likes": 1,
+"commentaires": 0
+}
+]
+}

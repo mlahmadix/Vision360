@@ -1,12 +1,22 @@
 # Bipo : mode d'emploi d'un épisode
 
 ## Économiser les tokens (à respecter)
-- Lire seulement : ce guide, `config.json`, `episodes.json`, `idees.md`, puis les 4 fichiers de l'épisode le plus récent.
+- Lire seulement : ce guide, le bilan de `python3 bipo/stats.py` (pas stats.json), `config.json`, `episodes.json`, `idees.md`, `lecons.md`, puis les 4 fichiers de l'épisode le plus récent.
 - NE PAS lire `moteur.py`, `sonlib.py`, `voix.py`, `autres/` ni les anciens épisodes. Pour un détail : `grep -n -A20 "^def souris" bipo/moteur.py`.
 - Regrouper les images de contrôle en une seule planche, 2 contrôles visuels au plus si tout va bien.
 - Pas de recherche web, sauf besoin réel.
 
-Short vertical 1080x1920, 30 i/s, 45 à 60 s, en français, sous-titres intégrés. Public familial : rien de violent, de médical, de politique, aucune vraie personne, marque ou personnage existant. Aucune copie d'une autre chaîne.
+Short vertical 1080x1920, 30 i/s, 35 à 45 s, en français, sous-titres intégrés. Public familial : rien de violent, de médical, de politique, aucune vraie personne, marque ou personnage existant. Aucune copie d'une autre chaîne.
+
+## Choisir le sujet avec les chiffres (chaque jour, avant d'écrire)
+1. Relever vues, likes, commentaires avec `stats.py add`, puis lire le bilan. Comparer à âge égal (24 h avec 24 h), jamais une vidéo d'hier avec une vidéo d'une semaine.
+2. Regarder dans l'ordre : pourcentage regardé et rétention (où les gens partent), vues à 24 h, likes en %, commentaires, abonnés gagnés. Lire aussi les commentaires : une idée ou un personnage réclamé vaut un point.
+3. Noter 3 sujets de `idees.md` de 0 à 3 sur : ressemblance avec ce qui marche, force de la question du titre, situation que tout le monde connaît, nouveauté. Prendre le meilleur total.
+4. Environ 2 épisodes sur 3 suivent la formule gagnante, 1 sur 3 teste UNE nouveauté (durée, accroche, lieu, personnage ou titre).
+5. Si les gens partent avant 3 s : refaire l'accroche. Au milieu : couper un suspect. Avant la fin : révéler plus tôt.
+6. Mettre `lecons.md` à jour avec le niveau de confiance. Pas de conclusion forte avec peu de vidéos. Compléter `idees.md` pour garder au moins 6 sujets.
+Seuls vues, likes et commentaires (déjà publics) vont dans le dépôt. Rétention, abonnés gagnés et données d'audience restent dans le compte rendu : les leçons n'en citent pas les chiffres.
+Le titre et l'histoire doivent rester honnêtes : pas de promesse que la vidéo ne tient pas.
 
 ## Recette
 1. **0-3 s : accroche** par une question ou un choc visuel, titre dans un badge rouge.
