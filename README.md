@@ -8,7 +8,7 @@ Dessins animés courts. Série principale : **Bipo**.
 | 2 | Il a voulu attraper le Soleil | 2026-12-26 | Bipo veut attraper le Soleil | à ajouter | [voir](https://www.youtube.com/shorts/SlDGvpNGGNg) |
 | 3 | Qui a volé l'étoile de Bipo ? | 2026-12-27 | Enquête : l'étoile de Bipo a disparu ; on y voit le loup et le monstre turquoise | à ajouter | [voir](https://www.youtube.com/shorts/KkNVUchSnH4) |
 | 4 | Qui a croqué la Lune ? | 2026-12-27 | Enquête : la Lune a été croquée | [fichier](videos/bipo-ep4-qui-a-croque-la-lune.mp4) | [voir](https://www.youtube.com/shorts/jg5VbDKrRRQ) |
-| 5 | Qui a mangé la Lune ? | 2026-12-27 | Enquête : le gruyère qui réparait la Lune a disparu | [fichier](videos/bipo-ep05-qui-a-mange-la-lune.mp4) |  |
+| 5 | Qui a mangé la Lune ? | 2026-12-27 | Enquête : le gruyère qui réparait la Lune a disparu | [fichier](videos/bipo-ep05-qui-a-mange-la-lune.mp4) | [voir](https://www.youtube.com/shorts/MVZPmDazBkU) |
 
 Hors série : [Ton frigo à 3h du mat](videos/ton-frigo-a-3h-du-mat.mp4) ([YouTube](https://www.youtube.com/shorts/cKuKHg8unps)), sources dans `autres/frigo`.
 
