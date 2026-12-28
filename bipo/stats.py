@@ -1,5 +1,5 @@
 """Compare les vidéos. Ajouter un relevé : python3 bipo/stats.py add youtube ep5 vues likes commentaires  |  Bilan : python3 bipo/stats.py
-Nouvelle vidéo : python3 bipo/stats.py pub ep5 2026-12-28T17:00"""
+Nouvelle vidéo : python3 bipo/stats.py pub ep5 2026-12-28T18:00"""
 import json,sys,os
 from datetime import datetime as D
 from zoneinfo import ZoneInfo
