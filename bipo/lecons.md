@@ -8,7 +8,10 @@ Confiance : faible = 1 ou 2 vidéos, moyenne = 3 à 5, forte = 6 et plus.
 - [faible] L'aventure sans mystère prend le moins de likes (ép. 2).
 - [moyenne] YouTube : les vidéos montent vers 1 100 à 1 250 vues en 24 h, puis presque plus.
 
-## Test en cours (un seul changement à la fois)
+## Test en cours
+- Ép. 7 : nouvelle formule complète à la demande de l'utilisateur (voix expressives, orchestre, catastrophe du quotidien, compte à rebours permanent). Plusieurs changements à la fois : on jugera la formule entière sur 5 épisodes, pas chaque élément.
+
+## Tests à relever
 - Ép. 6 : accroche par un son (ronflement dès la première image) au lieu d'une phrase, et indice à écouter.
 
 ## Tests terminés

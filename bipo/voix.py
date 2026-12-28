@@ -8,7 +8,7 @@ def mk(n):
     return so.OfflineTts(so.OfflineTtsConfig(model=so.OfflineTtsModelConfig(vits=so.OfflineTtsVitsModelConfig(model=glob.glob(d+'*.onnx')[0],tokens=d+'tokens.txt',data_dir=d+'espeak-ng-data',noise_scale=.75,noise_scale_w=.9),num_threads=2)))
 M={n:mk(n) for n in('upmc','siwis')}
 # id: who,model,sid,pitch,tempo,text
-C={'narr':('upmc',1,.93,.84),'bipo':('upmc',0,1.3,.92),'lune':('siwis',0,1.0,.88),'souris':('siwis',0,1.5,1.0),'hibou':('upmc',0,.86,.8),'monstre':('upmc',1,.74,.82)}
+C={'narr':('upmc',1,.93,.84),'bipo':('upmc',0,1.3,.92),'lune':('siwis',0,1.0,.88),'souris':('siwis',0,1.5,1.0),'hibou':('upmc',0,.86,.8),'chat':('upmc',1,.88,.8),'monstre':('upmc',1,.74,.82)}
 import repliques
 L=repliques.L; C.update(getattr(repliques,'VOIX',{}))
 r=so.OfflineRecognizer.from_whisper(*[glob.glob(T+'sherpa-onnx-whisper-small/*%s.int8.onnx'%k)[0] for k in('encoder','decoder')],tokens=glob.glob(T+'sherpa-onnx-whisper-small/*tokens.txt')[0],language='fr',num_threads=2)
@@ -27,7 +27,7 @@ def take(i,w,t):
 out={}
 import sys
 if len(sys.argv)>1: out=json.load(open('v/lines.json'))
-for i,w,t in L:
+for i,w,t,*_ in L:
     if len(sys.argv)>1 and i not in sys.argv[1:]: continue
     best=None
     for _ in range(8):

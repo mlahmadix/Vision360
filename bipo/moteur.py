@@ -208,6 +208,24 @@ def ours(c,x,y,s,t,ronfle=0,lid=1,arm='down'):
     ell(c,0,14,30,21); fs(c,INK,0); ell(c,-9,7,8,5); fs(c,(1,1,1,.8),0)
     c.move_to(-92,-104); c.curve_to(-88,-215,-30,-212,0,-192); c.curve_to(30,-212,88,-215,92,-104); c.close_path(); fs(c,h('b7834f'),8)
     c.rectangle(-93,-128,186,28); fs(c,h('ff5f6d'),6); ell(c,0,-98,168,24); fs(c,h('b7834f'),8); c.restore()
+def chat(c,x,y,s,t,lid=.45,look=(0,0),surpris=0,queue=1):
+    """Chat gris-bleu snob, assis. lid 0 ouvert..1 fermé ; surpris 0..1 dresse les oreilles et ouvre grand les yeux"""
+    o=mouth('chat',t); g=h('6f7fb5'); d=h('55639a'); m=h('f3ecff'); ell(c,x,y,150*s,17*s); fs(c,(0,0,.08,.3),0)
+    c.save(); c.translate(x,y); c.scale(s,s)
+    if queue: a=26*sin(t*2.2); limb(c,[(95,-30),(230,-10),(225,-130),(190+a,-185)],g,34,8)
+    c.move_to(-128,-14); c.curve_to(-150,-190,-80,-270,0,-270); c.curve_to(80,-270,150,-190,128,-14); c.curve_to(90,8,-90,8,-128,-14); fs(c,g,8); ell(c,0,-95,66,88); fs(c,m,0)
+    for q in(-1,1): ell(c,q*48,-14,44,24); fs(c,m,7)
+    c.translate(0,-300-14*surpris); c.rotate(.02*sin(t*1.7))
+    for q in(-1,1):
+        k=18*surpris; poly(c,[(q*142,-30),(q*(128-k*.4),-158-k),(q*38,-98)]); fs(c,g,8); poly(c,[(q*120,-62),(q*(116-k*.4),-128-k),(q*66,-92)]); fs(c,h('f2a0b5'),0)
+    ell(c,0,0,152,116); fs(c,g,8)
+    for k in(-1,0,1): rr(c,k*30-7,-112,14,40-8*abs(k),7); fs(c,d,0)
+    for q in(-1,1): ell(c,q*32,46,46,34); fs(c,m,0)
+    lids('55639a'); eyes(c,0,-14,36+10*surpris,64,t,look,lid*(1-surpris),0 if surpris else .15,.45+.28*surpris,5,freeze=surpris>.3)
+    c.set_source_rgba(*INK,.6); c.set_line_width(4)
+    for q in(-1,1):
+        for k in(-1,0,1): c.move_to(q*66,42+k*9); c.line_to(q*172,34+k*24)
+    c.stroke(); poly(c,[(-15,18),(15,18),(0,34)]); fs(c,h('f2708f'),5); mou(c,0,54,56,max(o,.55*surpris),-.5); c.restore()
 N=[(.643,-.766),(.50,-.62),(.50,-.47),(.63,-.47),(.63,-.33),(.50,-.33),(.50,-.18),(.63,-.18),(.63,-.04),(.76,.087),(.996,.087)]
 def lune(c,x,y,R,t,mood='sad',patch=0,face=True):
     glow(c,x,y,R*1.75,(1,.93,.6),.34); c.save(); c.translate(x,y); c.rotate(.02*sin(t*2)); c.scale(R,R); lw=.034

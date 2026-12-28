@@ -2,11 +2,18 @@
 
 ## Économiser les tokens (à respecter)
 - Lire seulement : ce guide, le bilan de `python3 bipo/stats.py` (pas stats.json), `config.json`, `episodes.json`, `idees.md`, `lecons.md`, puis les 4 fichiers de l'épisode le plus récent.
-- NE PAS lire `moteur.py`, `sonlib.py`, `voix.py`, `autres/` ni les anciens épisodes. Pour un détail : `grep -n -A20 "^def souris" bipo/moteur.py`.
+- NE PAS lire `moteur.py`, `sonlib.py`, `voix.py`, `voix_expressive.py`, `orchestre.py`, `autres/` ni les anciens épisodes. Pour un détail : `grep -n -A20 "^def souris" bipo/moteur.py`.
 - Regrouper les images de contrôle en une seule planche, 2 contrôles visuels au plus si tout va bien.
 - Pas de recherche web, sauf besoin réel.
 
-Short vertical 1080x1920, 30 i/s, 35 à 45 s, en français, sous-titres intégrés. Public familial : rien de violent, de médical, de politique, aucune vraie personne, marque ou personnage existant. Aucune copie d'une autre chaîne.
+Short vertical 1080x1920, 30 i/s, 25 à 36 s, en français, sous-titres intégrés. Public familial : rien de violent, de médical, de politique, aucune vraie personne, marque ou personnage existant. Aucune copie d'une autre chaîne.
+
+## Si l'épisode du jour est déjà dans episodes.json
+Il a été préparé d'avance : ne pas le refaire. Faire les statistiques, puis, si `youtube` vaut null et que le statut est "pret", le programmer sur YouTube (étape 5 de la tâche), noter l'identifiant et rendre compte comme d'habitude.
+
+## Demandes de l'utilisateur (28 décembre 2026)
+- Voix IA expressives, bruitages et musique de fond dans chaque épisode ; plus de voix Piper sauf panne.
+- Des histoires qui accrochent : situation que tout le monde a vécue, problème dès la première image.
 
 ## Choisir le sujet avec les chiffres (chaque jour, avant d'écrire)
 1. Relever vues, likes, commentaires avec `stats.py add`, puis lire le bilan. Comparer à âge égal (24 h avec 24 h), jamais une vidéo d'hier avec une vidéo d'une semaine.
@@ -18,7 +25,15 @@ Short vertical 1080x1920, 30 i/s, 35 à 45 s, en français, sous-titres intégr�
 Seuls vues, likes et commentaires (déjà publics) vont dans le dépôt. Rétention, abonnés gagnés et données d'audience restent dans le compte rendu : les leçons n'en citent pas les chiffres.
 Le titre et l'histoire doivent rester honnêtes : pas de promesse que la vidéo ne tient pas.
 
-## Recette
+## Recette A : la catastrophe du quotidien (depuis l'ép. 7, à préférer)
+1. **0 s : le problème est déjà là**, dit en moins de 10 mots, sans titre ni présentation. Gros élément visuel (pile à 1 %).
+2. **Un enjeu visible en permanence** : compte à rebours réel, jauge, distance.
+3. **Un obstacle ou une surprise toutes les 4 à 6 s**, chacun plus gênant que le précédent.
+4. **Un silence total** juste avant ou après la réplique la plus drôle.
+5. **Fausse victoire, puis chute logique** préparée par un indice visible, qui ramène à la première image (boucle).
+6. Dernière image : une question simple à laquelle tout le monde peut répondre en commentaire.
+
+## Recette B : l'enquête
 1. **0-3 s : accroche** par une question ou un choc visuel, titre dans un badge rouge.
 2. **3 suspects**, chacun avec un indice trompeur et une réplique drôle.
 3. **Un vrai indice caché**, visible dès le début et montré à la fin.
@@ -31,23 +46,24 @@ Varier : lieu, coupable (Bipo pas deux fois de suite), type d'indice (image, son
 - `lune` : grand visage expressif. `souris` : adore le gruyère, peureuse. `hibou` : voit tout, parle peu, blasé.
 - `monstre` : poilu, turquoise, cornes, yeux verts ; gentil, ne mange que de la salade.
 - `narr` : narrateur, voix d'homme grave de détective. Depuis l'ép. 6, on sait que c'est un ours : `ours(c,x,y,s,t,ronfle=0..1,lid=1 endormi|0.2 éveillé,arm='down|up')`.
+- `chat` : gris-bleu, snob, blasé, parle peu (« Non. »), voix grave. `chat(c,x,y,s,t,lid=0..1,look,surpris=0..1,queue)`.
 - Nouveau personnage : même trait (contour bleu nuit épais, formes rondes), une fonction de plus.
 
 ## Fabrication
 1. `bash bipo/setup.sh`
 2. Créer `episodes/epNN` avec 4 fichiers, sur le modèle du dernier épisode (nouvelle histoire, au moins un décor neuf) :
-   - `repliques.py` : la liste L. Puis `python3 ../../voix.py` crée les voix et affiche ce qu'un logiciel comprend ; `python3 ../../voix.py id1 id2` refait celles qui sont mal comprises.
+   - `repliques.py` : L=[(id, personnage, texte, émotion)], DEBIT={id: 1.1}. Puis `python3 ../../voix_expressive.py` en arrière-plan (3 prises par réplique, environ 1 min 30 par réplique). `... id1 id2` refait des répliques, `... choix b1=2` impose une prise. Écrire l'émotion comme à un acteur. Éviter les mots anglais, mal prononcés. En cas de panne : `voix.py` (Piper), et changer alors le crédit dans la description.
    - `tl.py` : chronologie et plans. Seule la partie entre `def shot` et `END=` change.
    - `draw.py` : fonction `frame(c,t,kind,name)` avec les plans et les décors propres à l'épisode.
-   - `son.py` : musique et bruitages (changer mélodie, tempo et ambiance).
+   - `son.py` : musique avec `orchestre.py` (vrais instruments ; `o.n(instrument,note,début,durée,force)`), écrite plan par plan, plus un bruitage pour chaque action visible. Changer mélodie, tempo et instruments. Musique et bruitages baissent sous chaque réplique ; revérifier que les voix restent comprises dans `v/final.wav`.
    Un personnage ou décor réutilisable s'ajoute à la fin des personnages dans `moteur.py`, avec sa ligne ci-dessous.
 3. **Avant le rendu** : `python3 draw.py still x.png 1.2 5 12 ...` et REGARDER les images de chaque plan. Rien de coupé, sous-titres lisibles (y vers 1450), rien d'important sous y=1560 ni à droite de x=930 entre y=1000 et 1560.
 4. `bash ../../render.sh ../../../videos/bipo-epNN-titre.mp4`, puis regarder une planche d'images de la vidéo finie et vérifier durée et son (-14 LUFS).
 5. Ne pas envoyer dans Git les dossiers v/ et out/ (déjà ignorés).
 
 ## Textes
-- Titre : question + emoji + `| Bipo Ép. N #shorts #animation #humour` (100 caractères au plus). Sans #shorts sur TikTok.
-- Description : une phrase d'appel, puis obligatoirement : `Voix de synthèse : Piper, données SIWIS (CC BY 4.0) et UPMC (CC BY-SA 4.0)`
+- Titre : question ou catastrophe + emoji + `| Bipo Ép. N #shorts #animation #humour` (100 caractères au plus). Sans #shorts sur TikTok.
+- Description : une phrase d'appel, puis obligatoirement : `Voix de synthèse : Qwen3-TTS (IA). Musique : banque de sons FluidR3.`
 - Si `made_for_kids` vaut true dans config.json : remplacer tout appel à commenter par « Dis-le à voix haute ! ».
 
 ## API du moteur (`from moteur import *`)
