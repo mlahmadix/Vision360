@@ -29,7 +29,7 @@ def ronfle(d):
 ro=np.zeros((N+SR*3,2))
 for a,d in SN: add(ro,ronfle(d),a,1)
 ro=ro[:N]; ro*=.95/abs(ro).max(); ro*=1.0
-for i,(a,b) in L.items(): ro*=(1-.62*np.clip(np.minimum((t-a+.05)/.06,(b+.05-t)/.1),0,1))[:,None]
+for i,(a,b) in L.items(): ro*=(1-.84*np.clip(np.minimum((t-a+.05)/.06,(b+.05-t)/.1),0,1))[:,None]
 # accroche, titres, fiches suspects
 add(fx,boom(.5),.02,.6); add(fx,noise(.3,'bandpass',[500,2500],14),.85,.3); [add(fx,mar(n,.5),.9+j*.06,.3) for j,n in enumerate((62,69,74))]
 n1=L['n1']; add(fx,box(74,1.5),n1[0]-.05,.14); add(fx,box(74,1.5),n1[0]+.3,.12); add(fx,box(74,1.5),n1[0]+.65,.1)
