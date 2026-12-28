@@ -9,6 +9,7 @@ Dessins animés courts. Série principale : **Bipo**.
 | 3 | Qui a volé l'étoile de Bipo ? | 2026-12-27 | Enquête : l'étoile de Bipo a disparu ; on y voit le loup et le monstre turquoise | à ajouter | [voir](https://www.youtube.com/shorts/KkNVUchSnH4) |
 | 4 | Qui a croqué la Lune ? | 2026-12-27 | Enquête : la Lune a été croquée | [fichier](videos/bipo-ep4-qui-a-croque-la-lune.mp4) | [voir](https://www.youtube.com/shorts/jg5VbDKrRRQ) |
 | 5 | Qui a mangé la Lune ? | 2026-12-27 | Enquête : le gruyère qui réparait la Lune a disparu | [fichier](videos/bipo-ep05-qui-a-mange-la-lune.mp4) | [voir](https://www.youtube.com/shorts/MVZPmDazBkU) |
+| 6 | Qui ronfle dans la forêt ? | 2026-12-28 | Enquête : un ronflement énorme réveille tout le campement | [fichier](videos/bipo-ep06-qui-ronfle-dans-la-foret.mp4) |  |
 
 Hors série : [Ton frigo à 3h du mat](videos/ton-frigo-a-3h-du-mat.mp4) ([YouTube](https://www.youtube.com/shorts/cKuKHg8unps)), sources dans `autres/frigo`.
 

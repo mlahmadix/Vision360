@@ -30,7 +30,7 @@ Varier : lieu, coupable (Bipo pas deux fois de suite), type d'indice (image, son
 - `bipo` : robot rouge corail, écran bleu nuit, yeux cyan, cœur ; petite voix aiguë. Naïf, sûr de lui, gaffeur.
 - `lune` : grand visage expressif. `souris` : adore le gruyère, peureuse. `hibou` : voit tout, parle peu, blasé.
 - `monstre` : poilu, turquoise, cornes, yeux verts ; gentil, ne mange que de la salade.
-- `narr` : narrateur, voix d'homme grave de détective.
+- `narr` : narrateur, voix d'homme grave de détective. Depuis l'ép. 6, on sait que c'est un ours : `ours(c,x,y,s,t,ronfle=0..1,lid=1 endormi|0.2 éveillé,arm='down|up')`.
 - Nouveau personnage : même trait (contour bleu nuit épais, formes rondes), une fonction de plus.
 
 ## Fabrication

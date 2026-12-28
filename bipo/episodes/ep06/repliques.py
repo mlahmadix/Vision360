@@ -1,0 +1,17 @@
+# (id, personnage, texte). Nouveau timbre : VOIX={'nom':('upmc' ou 'siwis', 0/1, hauteur, tempo)}
+L=[('b1','bipo',"Mais qui ronfle comme ça ?"),
+('n1','narr',"Trois heures du matin. Trois suspects. Écoute bien !"),
+('n3','narr',"Suspect numéro un. La souris."),
+('b2','bipo',"C'est toi qui ronfles ?"),
+('s1','souris',"Quoi ? J'ai du gruyère dans les oreilles !"),
+('n4','narr',"Suspect numéro deux. Monsieur hibou."),
+('h1','hibou',"Moi, la nuit, je travaille."),
+('n5','narr',"Suspect numéro trois. Le monstre."),
+('o1','monstre',"Moi, j'attends la salade du petit déjeuner !"),
+('n6','narr',"Alors, qui ronfle ? Tu as trois secondes."),
+('b3','bipo',"Attends ! Quand il parle, ça s'arrête !"),
+('n7','narr',"Qui ça, moi ?"),
+('b4','bipo',"Oui, toi ! Le narrateur !"),
+('n8','narr',"Impossible ! Je ne dors jamais !"),
+('b5','bipo',"C'est un ours ! Il hiberne !"),
+('b6','bipo',"Mais alors, qui raconte la fin ?")]

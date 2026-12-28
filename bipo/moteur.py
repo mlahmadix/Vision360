@@ -185,6 +185,29 @@ def monstre(c,x,y,s,t,look=(-.4,-.1),leaf=True,arm='up'):
     else: c.new_path(); c.move_to(-46,-178); c.line_to(46,-178); c.curve_to(40,-128,-40,-128,-46,-178); fs(c,h('6d2338'),7)
     poly(c,[(14,-172),(34,-172),(25,-150)]); fs(c,(1,1,1),4); c.restore()
 # ---- Lune
+def ours(c,x,y,s,t,ronfle=0,lid=1,arm='down'):
+    """Le narrateur : ours détective endormi. ronfle 0..1 gonfle le ventre et la bulle ; lid 1 = yeux fermés"""
+    o=mouth('narr',t); tk=talking('narr',t); g=h('8a5a3c'); d=h('6b4229'); m=h('e3b98a')
+    c.save(); c.translate(x,y); c.scale(s,s); b=1+.07*ronfle
+    for q in(-1,1): ell(c,q*95,-20,62,36); fs(c,d,8); ell(c,q*95,-16,30,18); fs(c,m,0)
+    ell(c,0,-150,165*b,150*b); fs(c,g,8); ell(c,0,-135,108*b,105*b); fs(c,m,0)
+    a=12*sin(t*8)*tk
+    for q in(-1,1):
+        P=[(q*140,-225),(q*205,-200),(q*190,-130),(q*110,-110+a*q)] if arm=='down' or q<0 else [(140,-225),(215,-240),(235,-290),(215,-330+a)]
+        limb(c,P,g,46,8); ell(c,*P[3],34,32); fs(c,d,8)
+    c.translate(0,-275); c.rotate(.05*sin(t*2)+(.1 if lid>.9 and not tk else 0)); c.translate(0,-85)
+    for q in(-1,1): ell(c,q*112,-78,44,44); fs(c,g,8); ell(c,q*112,-74,22,22); fs(c,m,0)
+    ell(c,0,0,150,128); fs(c,g,8); ell(c,0,42,86,64); fs(c,m,6)
+    if lid>.9:
+        c.set_line_cap(1); c.set_line_width(11); c.set_source_rgb(*INK)
+        for q in(-1,1): c.new_sub_path(); c.arc(q*62,-28,30,.15*pi,.85*pi)
+        c.stroke()
+    else: lids('6b4229'); eyes(c,0,-28,32,60,t,(0,.1),lid,.2,.5,3)
+    mou(c,0,72,70,max(o,ronfle*.75),1)
+    for q in(-1,1): c.move_to(0,34); c.curve_to(q*40,22,q*80,30,q*104,66); c.curve_to(q*70,70,q*24,70,0,46); c.close_path(); fs(c,d,6)
+    ell(c,0,14,30,21); fs(c,INK,0); ell(c,-9,7,8,5); fs(c,(1,1,1,.8),0)
+    c.move_to(-92,-104); c.curve_to(-88,-215,-30,-212,0,-192); c.curve_to(30,-212,88,-215,92,-104); c.close_path(); fs(c,h('b7834f'),8)
+    c.rectangle(-93,-128,186,28); fs(c,h('ff5f6d'),6); ell(c,0,-98,168,24); fs(c,h('b7834f'),8); c.restore()
 N=[(.643,-.766),(.50,-.62),(.50,-.47),(.63,-.47),(.63,-.33),(.50,-.33),(.50,-.18),(.63,-.18),(.63,-.04),(.76,.087),(.996,.087)]
 def lune(c,x,y,R,t,mood='sad',patch=0,face=True):
     glow(c,x,y,R*1.75,(1,.93,.6),.34); c.save(); c.translate(x,y); c.rotate(.02*sin(t*2)); c.scale(R,R); lw=.034
