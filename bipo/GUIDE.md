@@ -15,11 +15,19 @@ Il a été préparé d'avance : ne pas le refaire. Faire les statistiques, puis,
 - Voix IA expressives, bruitages et musique de fond dans chaque épisode ; plus de voix Piper sauf panne.
 - Des histoires qui accrochent : situation que tout le monde a vécue, problème dès la première image.
 
+## Gagner des abonnés (demande du 28 décembre 2026, pour tout épisode créé après l'ép. 7)
+1. **Accroche en 2 secondes** : la catastrophe est visible et audible dès la première image. Ni présentation, ni générique, ni « il était une fois ».
+2. **Une suite à découvrir** : juste après la chute, une réplique de Bipo de moins de 3 s annonce le prochain épisode, sur le modèle « Abonne-toi : demain, je... ». Puis l'image revient au début (boucle). La question à commenter va à l'écran en même temps, et dans le commentaire à épingler.
+   - Choisir donc le sujet du lendemain avant d'écrire, et le noter dans le champ `suite` de `episodes.json`.
+   - L'épisode suivant DOIT tenir cette promesse : lire la `suite` du dernier épisode avant de choisir le sujet. Elle passe avant la notation des sujets.
+   - Si made_for_kids vaut true : annoncer la suite sans demander de s'abonner.
+3. **Humour du quotidien d'abord** : environ 2 épisodes sur 3 (recette A), le reste en enquête ou en test. Garder au moins 4 sujets du quotidien dans `idees.md`.
+
 ## Choisir le sujet avec les chiffres (chaque jour, avant d'écrire)
 1. Relever vues, likes, commentaires avec `stats.py add`, puis lire le bilan. Comparer à âge égal (24 h avec 24 h), jamais une vidéo d'hier avec une vidéo d'une semaine.
 2. Regarder dans l'ordre : pourcentage regardé et rétention (où les gens partent), vues à 24 h, likes en %, commentaires, abonnés gagnés. Lire aussi les commentaires : une idée ou un personnage réclamé vaut un point.
 3. Noter 3 sujets de `idees.md` de 0 à 3 sur : ressemblance avec ce qui marche, force de la question du titre, situation que tout le monde connaît, nouveauté. Prendre le meilleur total.
-4. Environ 2 épisodes sur 3 suivent la formule gagnante, 1 sur 3 teste UNE nouveauté (durée, accroche, lieu, personnage ou titre).
+4. Environ 2 épisodes sur 3 sont du quotidien (recette A), sauf si les chiffres montrent nettement autre chose ; 1 sur 3 teste UNE nouveauté (durée, accroche, lieu, personnage ou titre).
 5. Si les gens partent avant 3 s : refaire l'accroche. Au milieu : couper un suspect. Avant la fin : révéler plus tôt.
 6. Mettre `lecons.md` à jour avec le niveau de confiance. Pas de conclusion forte avec peu de vidéos. Compléter `idees.md` pour garder au moins 6 sujets.
 Seuls vues, likes et commentaires (déjà publics) vont dans le dépôt. Rétention, abonnés gagnés et données d'audience restent dans le compte rendu : les leçons n'en citent pas les chiffres.
@@ -31,14 +39,14 @@ Le titre et l'histoire doivent rester honnêtes : pas de promesse que la vidéo 
 3. **Un obstacle ou une surprise toutes les 4 à 6 s**, chacun plus gênant que le précédent.
 4. **Un silence total** juste avant ou après la réplique la plus drôle.
 5. **Fausse victoire, puis chute logique** préparée par un indice visible, qui ramène à la première image (boucle).
-6. Dernière image : une question simple à laquelle tout le monde peut répondre en commentaire.
+6. Annonce de la suite (voir « Gagner des abonnés »), avec à l'écran une question simple à laquelle tout le monde peut répondre en commentaire.
 
 ## Recette B : l'enquête
 1. **0-3 s : accroche** par une question ou un choc visuel, titre dans un badge rouge.
 2. **3 suspects**, chacun avec un indice trompeur et une réplique drôle.
 3. **Un vrai indice caché**, visible dès le début et montré à la fin.
 4. **Compte à rebours 3-2-1**, tic-tac, cœur.
-5. **Révélation surprenante mais logique**, puis une dernière blague qui ramène au début (boucle).
+5. **Révélation surprenante mais logique**, puis une dernière blague, l'annonce de la suite, et retour au début (boucle).
 Varier : lieu, coupable (Bipo pas deux fois de suite), type d'indice (image, son, ombre, trace), décor de jour ou de nuit. Répliques de moins de 10 mots.
 
 ## Personnages (fonctions dans moteur.py)
@@ -77,4 +85,4 @@ c = contexte cairo, t = temps en s, (x,y) = pieds du personnage, s = taille (1 =
 - Son : `mar piz box vib low noise filt`, `add(piste,son,temps,gain,pan)`
 
 ## Après l'épisode
-Compléter `episodes.json` (dont sujet, lieu, suspects, script), retirer le sujet de `idees.md`, puis lancer `python3 bipo/index.py` qui met à jour le README.
+Compléter `episodes.json` (dont sujet, lieu, suspects, script, suite), retirer le sujet de `idees.md`, puis lancer `python3 bipo/index.py` qui met à jour le README.
