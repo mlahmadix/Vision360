@@ -4,5 +4,8 @@
   "fuseau": "Europe/Paris",
   "youtube_compte_windsor": "276725",
   "tiktok_compte_windsor": "_000ViYGvz58iSS1mEsWj-ZOoFzNG_FgTA62",
-  "pause": false
+  "pause": false,
+  "publication_buffer": [
+    "2026-12-31"
+  ]
 }

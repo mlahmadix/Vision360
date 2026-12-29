@@ -14,6 +14,9 @@ Il a été préparé d'avance : ne pas le refaire. Faire les statistiques, puis,
 ## Nom de la chaîne
 La chaîne YouTube et le compte TikTok s'appellent maintenant « Inspecteur Bipo » (TikTok : @inspecteurbipo). Ne plus écrire l'ancien nom, Vision360, dans les vidéos, titres, descriptions ou messages. Seul le dépôt GitHub garde ce nom : ne pas modifier ses liens.
 
+## Outil de publication
+Windsor.ai publie sur YouTube et TikTok, sauf aux dates listées dans `publication_buffer` de `config.json` : ces jours-là, Buffer publie les deux à 18h depuis une autre conversation. Ne rien envoyer avec Windsor.ai à ces dates, pour éviter un doublon.
+
 ## Règles de contenu du 28 décembre 2026 (priment sur tout le reste, dès l'ép. 8)
 - Lieux que tout le monde connaît : école, cantine, piscine, bus...
 - Dès les premières secondes, une accusation ou une injustice claire ; le titre suit ce modèle : « Bipo a vidé la cantine… mais il ne mange pas ! ».
