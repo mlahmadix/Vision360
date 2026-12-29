@@ -13,7 +13,7 @@ Confiance : faible = 1 ou 2 vidéos, moyenne = 3 à 5, forte = 6 et plus.
 ## Test en cours
 - Ép. 7 : nouvelle formule complète à la demande de l'utilisateur (voix expressives, orchestre, catastrophe du quotidien, compte à rebours permanent). Plusieurs changements à la fois : on jugera la formule entière sur 5 épisodes, pas chaque élément.
 
-- Ép. 8 à 12 : durée de 1 min 10 à 1 min 20, lieu du quotidien, accusation dès le début. Comparer le pourcentage regardé.
+- Ép. 8 à 12 : 40 à 50 s, lieu du quotidien, nouveau début (action immédiate, plans courts, surprises vers 5 s et 10 s). Comparer surtout la part de gens encore là à 3 s et à 10 s.
 - L'ép. 7 (36 s) sert de point de comparaison court.
 
 ## Tests terminés

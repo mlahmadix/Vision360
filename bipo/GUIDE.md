@@ -6,7 +6,7 @@
 - Regrouper les images de contrôle en une seule planche, 2 contrôles visuels au plus si tout va bien.
 - Pas de recherche web, sauf besoin réel.
 
-Short vertical 1080x1920, 30 i/s, 1 min 10 à 1 min 20 (test, voir ci-dessous), moins de 90 Mo, en français, sous-titres intégrés. Public familial : rien de violent, de médical, de politique, aucune vraie personne, marque ou personnage existant. Aucune copie d'une autre chaîne.
+Short vertical 1080x1920, 30 i/s, 40 à 50 secondes, moins de 90 Mo, en français, sous-titres intégrés. Public familial : rien de violent, de médical, de politique, aucune vraie personne, marque ou personnage existant. Aucune copie d'une autre chaîne.
 
 ## Si l'épisode du jour est déjà dans episodes.json
 Il a été préparé d'avance : ne pas le refaire. Faire les statistiques, puis, si `youtube` vaut null et que le statut est "pret", le programmer sur YouTube (étape 5 de la tâche), noter l'identifiant et rendre compte comme d'habitude.
@@ -15,7 +15,10 @@ Il a été préparé d'avance : ne pas le refaire. Faire les statistiques, puis,
 - Lieux que tout le monde connaît : école, cantine, piscine, bus...
 - Dès les premières secondes, une accusation ou une injustice claire ; le titre suit ce modèle : « Bipo a vidé la cantine… mais il ne mange pas ! ».
 - Un vrai indice visible dès la première seconde ET dans chaque plan large. Fausse piste bienvenue. Appel à trouver l'indice avant la fin, puis chute drôle, si possible en boucle.
-- Durée : 1 min 10 à 1 min 20, sans temps mort. Test sur 5 épisodes (8 à 12) : comparer le pourcentage moyen regardé avec les anciens. Baisse nette = le dire et proposer 1 minute.
+- Durée : 40 à 50 secondes, chute, annonce de la suite et boucle comprises (décision de l'utilisateur du 29 décembre, remplace 1 min 10 à 1 min 20). Couper un suspect ou une réplique plutôt que d'accélérer les voix.
+- Bipo reste le héros, mais le sujet et le lieu changent à chaque épisode : cantine, école, restaurant, bus, piscine, supermarché... Plus d'épisode sur la Lune pour l'instant.
+- Début (test sur les ép. 8 à 12) : action dès la première image, première phrase de 6 mots au plus, nouveau plan ou geste fort toutes les 1 à 2 s pendant les 3 premières secondes, puis une surprise vers 5 s et une autre vers 10 s.
+- Première image différente de celle de l'épisode précédent : autre lieu, autre couleur dominante, autre cadrage.
 - Public familial, ados et parents compris. Ne copier ni les personnages ni les histoires d'une autre chaîne (Loupi la Boulette en particulier).
 - Varier situations et ressorts d'un épisode à l'autre. Publication à 18h.
 
