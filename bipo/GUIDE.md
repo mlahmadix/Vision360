@@ -11,6 +11,9 @@ Short vertical 1080x1920, 30 i/s, 40 à 50 secondes, moins de 90 Mo, en françai
 ## Si l'épisode du jour est déjà dans episodes.json
 Il a été préparé d'avance : ne pas le refaire. Faire les statistiques, puis, si `youtube` vaut null et que le statut est "pret", le programmer sur YouTube (étape 5 de la tâche), noter l'identifiant et rendre compte comme d'habitude.
 
+## Nom de la chaîne
+La chaîne YouTube et le compte TikTok s'appellent maintenant « Inspecteur Bipo » (TikTok : @inspecteurbipo). Ne plus écrire l'ancien nom, Vision360, dans les vidéos, titres, descriptions ou messages. Seul le dépôt GitHub garde ce nom : ne pas modifier ses liens.
+
 ## Règles de contenu du 28 décembre 2026 (priment sur tout le reste, dès l'ép. 8)
 - Lieux que tout le monde connaît : école, cantine, piscine, bus...
 - Dès les premières secondes, une accusation ou une injustice claire ; le titre suit ce modèle : « Bipo a vidé la cantine… mais il ne mange pas ! ».

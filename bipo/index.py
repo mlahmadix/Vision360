@@ -1,7 +1,7 @@
 """Met à jour README.md à partir de episodes.json"""
 import json,os
 R=os.path.dirname(os.path.abspath(__file__)); E=json.load(open(R+"/episodes.json"))
-o=["# Vision360","","Dessins animés courts. Série principale : **Bipo**.","","| Ép. | Titre | Date | Sujet | Vidéo | YouTube |","|---|---|---|---|---|---|"]
+o=["# Inspecteur Bipo","","Dessins animés courts. Série principale : **Bipo**.","","| Ép. | Titre | Date | Sujet | Vidéo | YouTube |","|---|---|---|---|---|---|"]
 for e in E:
     v=f"[fichier]({e['video']})" if e.get("video") else "à ajouter"
     y=f"[voir](https://www.youtube.com/shorts/{e['youtube']})" if e.get("youtube") else ""
