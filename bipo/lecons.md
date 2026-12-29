@@ -6,13 +6,16 @@ Confiance : faible = 1 ou 2 vidéos, moyenne = 3 à 5, forte = 6 et plus.
 - [faible] Ne pas refaire le même sujet le lendemain : l'ép. 5 (encore la Lune, même mécanique que l'ép. 4) démarre très mal sur YouTube et perd les gens plus tôt sur TikTok. Autres causes possibles : plusieurs vidéos le même jour, publication tardive.
 - [faible] Raccourcir ne suffit pas : l'ép. 5, plus court, n'est pas mieux regardé que l'ép. 4.
 - [faible] L'aventure sans mystère prend le moins de likes (ép. 2).
-- [moyenne] YouTube : les vidéos montent vers 1 100 à 1 250 vues en 24 h, puis presque plus.
+- [moyenne] YouTube : les vidéos montent vers 1 000 à 1 250 vues en 24 h, puis presque plus.
+- [faible] Ép. 6 (enquête à écouter, publiée à 17h) : 894 vues à 21 h, au niveau des ép. 1 et 2 au même âge, sous l'ép. 3, le frigo et l'ép. 4 ; seulement 1 % de likes. Un indice sonore ne suffit pas : garder un indice VISIBLE et un lieu du quotidien.
+- [moyenne] TikTok : toutes les vidéos plafonnent entre 226 et 259 vues ; le sujet n'y change presque rien pour l'instant.
 
 ## Test en cours
 - Ép. 7 : nouvelle formule complète à la demande de l'utilisateur (voix expressives, orchestre, catastrophe du quotidien, compte à rebours permanent). Plusieurs changements à la fois : on jugera la formule entière sur 5 épisodes, pas chaque élément.
 
-## Tests à relever
-- Ép. 6 : accroche par un son (ronflement dès la première image) au lieu d'une phrase, et indice à écouter.
+- Ép. 8 à 12 : durée de 1 min 10 à 1 min 20, lieu du quotidien, accusation dès le début. Comparer le pourcentage regardé.
+- L'ép. 7 (36 s) sert de point de comparaison court.
 
 ## Tests terminés
+- Ép. 6, accroche par un son et indice à écouter : pas de gain visible, moins de likes que les autres enquêtes. À ne pas répéter tout de suite.
 - Ép. 5, enquête raccourcie à 35-45 s : pas de gain visible (sujet répété, donc test peu fiable).
