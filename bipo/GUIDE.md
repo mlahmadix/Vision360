@@ -17,6 +17,15 @@ La chaîne YouTube et le compte TikTok s'appellent maintenant « Inspecteur Bipo
 ## Outil de publication
 Windsor.ai publie sur YouTube et TikTok, sauf aux dates listées dans `publication_buffer` de `config.json` : ces jours-là, Buffer publie les deux à 18h depuis une autre conversation. Ne rien envoyer avec Windsor.ai à ces dates, pour éviter un doublon.
 
+## Qualité d'image (défauts vus dans l'ép. 7, à éviter dès l'ép. 8)
+- Remplir le cadre : personnages grands et centrés ; un élément de décor au premier plan en bas (table, plateau, sac) au lieu d'un sol vide. Rien d'important sous y=1560.
+- Décor riche et lisible : au moins 5 objets propres au lieu, 3 profondeurs (fond, milieu, premier plan), une source de lumière visible.
+- Volume : ombre au sol et sur un côté des personnages, reflet léger de l'autre.
+- Rien ne se chevauche par erreur : compteurs, badges et textes sur un fond calme, jamais sur une fenêtre, un tableau ou un autre texte. Aucun personnage coupé, sauf entrée ou sortie voulue.
+- Effets complets : les rayons et halos vont jusqu'au bord de l'image ou s'effacent en douceur. Pas de papier ou panneau vide sans raison.
+- Pas deux plans de suite avec la même pose ; mouvements avec élan et petit rebond.
+- Contrôle : une image par plan, relue avec cette liste avant le rendu final.
+
 ## Règles de contenu du 28 décembre 2026 (priment sur tout le reste, dès l'ép. 8)
 - Lieux que tout le monde connaît : école, cantine, piscine, bus...
 - Dès les premières secondes, une accusation ou une injustice claire ; le titre suit ce modèle : « Bipo a vidé la cantine… mais il ne mange pas ! ».
