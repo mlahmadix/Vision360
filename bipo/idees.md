@@ -1,13 +1,12 @@
 # Sujets à faire (retirer la ligne une fois l'épisode créé)
 
-## Prochain épisode (ép. 8), à resserrer en 40 à 50 s
-- **Bipo a vidé la CANTINE… mais il ne mange pas !** Cantine vide, Bipo seul, saladier plein visible derrière lui (indice). Le hibou l'accuse ; Bipo n'a même pas de bouche pour manger et sort sa loupe. Des miettes de gruyère mènent au cartable de la souris : elle avoue le fromage, pas les quarante pizzas (fausse piste). Le monstre cache son ventre et dit ne manger que de la salade. 3-2-1. Tout a disparu sauf la salade : c'est lui, « J'ai commencé par le dessert ». Bipo se branche, la cantine s'éteint, tous crient « C'est BIPO ! » (boucle).
+## Prochain épisode (ép. 9), annoncé à la fin de l'ép. 8 : à tenir
+- **Toute la classe a ZÉRO… sauf Bipo !** (indice : le hibou corrige sa feuille à l'envers). 40 à 50 s. Autre couleur dominante que le jaune de la cantine.
 
-## Notes du 29 décembre (ressemblance + question + vécu + nouveauté, sur 12)
-- Cantine 11 (2+3+3+3) ; toute la classe a 0 : 10 (2+3+3+2) ; bus sans chauffeur 9 (1+3+2+3).
+## Notes du 30 décembre (ressemblance + question + vécu + nouveauté, sur 12)
+- Cantine 12 (3+3+3+3), faite ; toute la classe a 0 : 11 (3+3+3+2) ; addition au restaurant : 9 (2+3+2+2). La ressemblance monte : le quotidien (ép. 7) marche.
 
 ## Idées du 28 décembre
-- Toute la classe a 0, sauf Bipo (indice : le hibou corrige sa feuille à l'envers)
 - Le bus part sans chauffeur (indice : l'antenne de Bipo clignote avec les phares)
 - La récré ne finit plus (indice : un gros bouton rouge dans la salade du monstre)
 - Qui a écrit sur le tableau cette nuit ? (indice : de la craie sur les doigts de Bipo, qui écrit en dormant)

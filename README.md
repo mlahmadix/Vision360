@@ -11,6 +11,7 @@ Dessins animés courts. Série principale : **Bipo**.
 | 5 | Qui a mangé la Lune ? | 2026-12-27 | Enquête : le gruyère qui réparait la Lune a disparu | [fichier](videos/bipo-ep05-qui-a-mange-la-lune.mp4) | [voir](https://www.youtube.com/shorts/MVZPmDazBkU) |
 | 6 | Qui ronfle dans la forêt ? | 2026-12-28 | Enquête : un ronflement énorme réveille tout le campement | [fichier](videos/bipo-ep06-qui-ronfle-dans-la-foret.mp4) | [voir](https://www.youtube.com/shorts/Bdnhy8BwvtA) |
 | 7 | Un pour cent de batterie | 2026-12-29 | Quotidien : Bipo n'a plus que 1 % de batterie et toutes les prises sont occupées | [fichier](videos/bipo-ep07-un-pour-cent-de-batterie.mp4) | [voir](https://www.youtube.com/shorts/s5a62XEnas4) |
+| 8 | Bipo a vidé la cantine | 2026-12-30 | Enquête du quotidien : quarante pizzas ont disparu à la cantine, Bipo est accusé alors qu'il ne mange pas | [fichier](videos/bipo-ep08-bipo-a-vide-la-cantine.mp4) |  |
 
 Hors série : [Ton frigo à 3h du mat](videos/ton-frigo-a-3h-du-mat.mp4) ([YouTube](https://www.youtube.com/shorts/cKuKHg8unps)), sources dans `autres/frigo`.
 

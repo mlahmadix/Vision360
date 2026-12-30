@@ -9,6 +9,8 @@ Confiance : faible = 1 ou 2 vidéos, moyenne = 3 à 5, forte = 6 et plus.
 - [moyenne] YouTube : les vidéos montent vers 1 000 à 1 250 vues en 24 h, puis presque plus.
 - [faible] Ép. 6 (enquête à écouter, publiée à 17h) : 894 vues à 21 h, au niveau des ép. 1 et 2 au même âge, sous l'ép. 3, le frigo et l'ép. 4 ; seulement 1 % de likes. Un indice sonore ne suffit pas : garder un indice VISIBLE et un lieu du quotidien.
 - [moyenne] TikTok : toutes les vidéos plafonnent entre 226 et 259 vues ; le sujet n'y change presque rien pour l'instant.
+- [faible] Ép. 7 (quotidien, voix expressives, orchestre, compte à rebours, 18h) : 2 245 vues YouTube à 20 h, presque le double des autres à 24 h, 3 commentaires (dont le nôtre) et le meilleur taux de likes sur TikTok. Garder la formule ; on ne sait pas encore quel changement a compté.
+- [moyenne] Sur TikTok, la plupart des gens partent dans les 3 premières secondes, quel que soit le sujet. Le quotidien (frigo, ép. 7) garde mieux ceux qui restent.
 
 ## Test en cours
 - Ép. 7 : nouvelle formule complète à la demande de l'utilisateur (voix expressives, orchestre, catastrophe du quotidien, compte à rebours permanent). Plusieurs changements à la fois : on jugera la formule entière sur 5 épisodes, pas chaque élément.

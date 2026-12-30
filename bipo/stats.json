@@ -7,7 +7,8 @@
 "ep4": "2026-12-27T14:01",
 "ep5": "2026-12-27T20:32",
 "ep6": "2026-12-28T17:00",
-"ep7": "2026-12-29T18:00"
+"ep7": "2026-12-29T18:00",
+"ep8": "2026-12-30T18:00"
 },
 "releves": [
 {
@@ -848,6 +849,126 @@
 "video": "ep6",
 "vues": 1181,
 "likes": 13,
+"commentaires": 0
+},
+{
+"releve": "2026-12-30T13:50",
+"plateforme": "youtube",
+"video": "ep1",
+"vues": 1178,
+"likes": 19,
+"commentaires": 0
+},
+{
+"releve": "2026-12-30T13:50",
+"plateforme": "youtube",
+"video": "ep2",
+"vues": 1172,
+"likes": 12,
+"commentaires": 0
+},
+{
+"releve": "2026-12-30T13:50",
+"plateforme": "youtube",
+"video": "ep3",
+"vues": 1211,
+"likes": 20,
+"commentaires": 0
+},
+{
+"releve": "2026-12-30T13:50",
+"plateforme": "youtube",
+"video": "frigo",
+"vues": 1260,
+"likes": 19,
+"commentaires": 0
+},
+{
+"releve": "2026-12-30T13:50",
+"plateforme": "youtube",
+"video": "ep4",
+"vues": 1235,
+"likes": 20,
+"commentaires": 1
+},
+{
+"releve": "2026-12-30T13:50",
+"plateforme": "youtube",
+"video": "ep5",
+"vues": 5,
+"likes": 1,
+"commentaires": 0
+},
+{
+"releve": "2026-12-30T13:50",
+"plateforme": "youtube",
+"video": "ep6",
+"vues": 1179,
+"likes": 13,
+"commentaires": 0
+},
+{
+"releve": "2026-12-30T13:50",
+"plateforme": "youtube",
+"video": "ep7",
+"vues": 2245,
+"likes": 37,
+"commentaires": 3
+},
+{
+"releve": "2026-12-30T13:50",
+"plateforme": "tiktok",
+"video": "ep1",
+"vues": 236,
+"likes": 6,
+"commentaires": 0
+},
+{
+"releve": "2026-12-30T13:50",
+"plateforme": "tiktok",
+"video": "ep2",
+"vues": 248,
+"likes": 4,
+"commentaires": 0
+},
+{
+"releve": "2026-12-30T13:50",
+"plateforme": "tiktok",
+"video": "frigo",
+"vues": 264,
+"likes": 7,
+"commentaires": 0
+},
+{
+"releve": "2026-12-30T13:50",
+"plateforme": "tiktok",
+"video": "ep4",
+"vues": 248,
+"likes": 7,
+"commentaires": 0
+},
+{
+"releve": "2026-12-30T13:50",
+"plateforme": "tiktok",
+"video": "ep5",
+"vues": 231,
+"likes": 5,
+"commentaires": 0
+},
+{
+"releve": "2026-12-30T13:50",
+"plateforme": "tiktok",
+"video": "ep6",
+"vues": 227,
+"likes": 4,
+"commentaires": 0
+},
+{
+"releve": "2026-12-30T13:50",
+"plateforme": "tiktok",
+"video": "ep7",
+"vues": 241,
+"likes": 12,
 "commentaires": 0
 }
 ]
