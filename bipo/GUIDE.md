@@ -26,7 +26,15 @@ Windsor.ai publie sur YouTube et TikTok, sauf aux dates listées dans `publicati
 - Pas deux plans de suite avec la même pose ; mouvements avec élan et petit rebond.
 - Contrôle : une image par plan, relue avec cette liste avant le rendu final.
 
-## Règles de contenu du 28 décembre 2026 (priment sur tout le reste, dès l'ép. 8)
+## Les 6 règles de chaque épisode (utilisateur, 31 décembre 2026 : priment sur tout le reste, dès l'ép. 10)
+1. Accroche spectaculaire dès la première seconde : une seule image géante, comprise sans le son (modèle : le tampon 0/20 de l'ép. 9).
+2. Ni présentation ni introduction.
+3. Un problème immédiatement identifiable, puis un enjeu visible en permanence (chrono, jauge, distance).
+4. Changements visuels réguliers : nouveau plan ou recadrage toutes les 1 à 2 s au début, puis toutes les 2 à 3 s.
+5. Une fin surprenante ou amusante, logique avec l'indice.
+6. Une invitation discrète à s'abonner : petite étiquette écrite à la fin (2 s environ), jamais dite à voix haute. Même chose pour l'annonce du prochain épisode.
+
+## Règles de contenu du 28 décembre 2026 (valables sauf si les 6 règles ci-dessus disent autre chose)
 - Lieux que tout le monde connaît : école, cantine, piscine, bus...
 - Dès les premières secondes, une accusation ou une injustice claire ; le titre suit ce modèle : « Bipo a vidé la cantine… mais il ne mange pas ! ».
 - Un vrai indice visible dès la première seconde ET dans chaque plan large. Fausse piste bienvenue. Appel à trouver l'indice avant la fin, puis chute drôle, si possible en boucle.
@@ -43,7 +51,7 @@ Windsor.ai publie sur YouTube et TikTok, sauf aux dates listées dans `publicati
 
 ## Gagner des abonnés (demande du 28 décembre 2026, pour tout épisode créé après l'ép. 7)
 1. **Accroche en 2 secondes** : la catastrophe est visible et audible dès la première image. Ni présentation, ni générique, ni « il était une fois ».
-2. **Une suite à découvrir** : juste après la chute, une réplique de Bipo de moins de 3 s annonce le prochain épisode, sur le modèle « Abonne-toi : demain, je... ». Puis l'image revient au début (boucle). La question à commenter va à l'écran en même temps, et dans le commentaire à épingler.
+2. **Une suite à découvrir** : près de la chute, une petite étiquette écrite annonce le prochain épisode (« Demain : le bus sans chauffeur »), puis « Abonne-toi ? ». Bipo ne le dit pas. Puis l'image revient au début (boucle). La question à commenter va dans la description et dans le commentaire à épingler.
    - Choisir donc le sujet du lendemain avant d'écrire, et le noter dans le champ `suite` de `episodes.json`.
    - L'épisode suivant DOIT tenir cette promesse : lire la `suite` du dernier épisode avant de choisir le sujet. Elle passe avant la notation des sujets.
    - Si made_for_kids vaut true : annoncer la suite sans demander de s'abonner.
