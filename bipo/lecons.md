@@ -11,7 +11,7 @@ Confiance : faible = 1 ou 2 vidéos, moyenne = 3 à 5, forte = 6 et plus.
 - [moyenne] TikTok : toutes les vidéos plafonnent entre 226 et 259 vues ; le sujet n'y change presque rien pour l'instant.
 - [faible] Ép. 7 (quotidien, voix expressives, orchestre, compte à rebours, 18h) : 2 245 vues YouTube à 20 h, presque le double des autres à 24 h, 3 commentaires (dont le nôtre) et le meilleur taux de likes sur TikTok. Garder la formule ; on ne sait pas encore quel changement a compté.
 - [moyenne] Sur TikTok, la plupart des gens partent dans les 3 premières secondes, quel que soit le sujet. Le quotidien (frigo, ép. 7) garde mieux ceux qui restent.
-- [faible] Ép. 8 (cantine) : 914 vues YouTube à 15 h contre 1 839 pour l'ép. 7 au même âge, et moins de likes. Sur TikTok, 628 vues (record des dessins animés) mais les gens partent plus vite. Hypothèse : première image trop chargée et pas d'enjeu permanent à l'écran.
+- [faible] Ép. 8 (cantine) : 955 vues YouTube à 20 h, contre 2 245 pour l'ép. 7 au même âge et 894 pour l'ép. 6 à 21 h ; moins de likes. Sur TikTok, 688 vues (record des dessins animés) mais les gens partent plus vite que devant tous les autres épisodes. Hypothèse : première image trop chargée et pas d'enjeu permanent à l'écran. Donc une seule image géante au départ et un chrono ou une distance toujours visible (ép. 9, puis ép. 10).
 
 ## Test en cours
 - Ép. 9 (demande de l'utilisateur) : une seule image géante au départ (0/20), chrono permanent dès 11 s, recadrage toutes les 1 à 2 s au début, abonnement discret écrit et jamais dit. Comparer à l'ép. 7 et à l'ép. 8.
