@@ -1,0 +1,412 @@
+
+********
+Warning: flash-attn is not installed. Will only run the manual PyTorch version. Please install flash-attn for faster inference.
+********
+ 
+/bin/sh: 1: sox: not found
+SoX could not be found!
+
+    If you do not have SoX, proceed here:
+     - - - http://sox.sourceforge.net/ - - -
+
+    If you do (or think that you should) have SoX, double-check your
+    path variables.
+    
+Fetching 4 files:   0%|          | 0/4 [00:00<?, ?it/s]Fetching 4 files: 100%|██████████| 4/4 [00:00<00:00, 2431.83it/s]
+sandbox image: sherpa_onnx 1.12.40 will load small-encoder.int8.onnx and small-decoder.int8.onnx unchanged, so it runs as usual. Copies of them made to use less CPU must first pass a test in this sandbox. They were not tried, because they have not been compared with the originals on the package's onnxruntime, 1.24.4. Later loads of these files in this sandbox with the same arguments will not try them. No action is needed.
+Setting `pad_token_id` to `eos_token_id`:2150 for open-end generation.
+/project/sherpa-onnx/csrc/offline-stream.cc:AcceptWaveformImpl:131 Creating a resampler:
+   in_sample_rate: 48000
+   output_sample_rate: 16000
+
+  s1 0 2.10s compris 0.56 485Hz vie 4.4 note 0.87 |  Toa, tu, un
+Setting `pad_token_id` to `eos_token_id`:2150 for open-end generation.
+/project/sherpa-onnx/csrc/offline-stream.cc:AcceptWaveformImpl:131 Creating a resampler:
+   in_sample_rate: 48000
+   output_sample_rate: 16000
+
+  s1 1 2.95s compris 1.00 398Hz vie 1.8 note 1.75 |  Trois... Deux... Un...
+s1 souris prise 1
+Setting `pad_token_id` to `eos_token_id`:2150 for open-end generation.
+/project/sherpa-onnx/csrc/offline-stream.cc:AcceptWaveformImpl:131 Creating a resampler:
+   in_sample_rate: 48000
+   output_sample_rate: 16000
+
+  o1 0 2.15s compris 0.00 198Hz vie 5.4 note -0.50 |  Ah... Ah... Ah...
+Setting `pad_token_id` to `eos_token_id`:2150 for open-end generation.
+/project/sherpa-onnx/csrc/offline-stream.cc:AcceptWaveformImpl:131 Creating a resampler:
+   in_sample_rate: 48000
+   output_sample_rate: 16000
+
+  o1 1 2.34s compris 0.00 429Hz vie 6.4 note -1.28 |  ...
+o1 monstre prise 0
+Setting `pad_token_id` to `eos_token_id`:2150 for open-end generation.
+/project/sherpa-onnx/csrc/offline-stream.cc:AcceptWaveformImpl:131 Creating a resampler:
+   in_sample_rate: 48000
+   output_sample_rate: 16000
+
+  h1 0 1.42s compris 0.64 119Hz vie 2.9 note 1.36 |  Minui e kasei !
+Setting `pad_token_id` to `eos_token_id`:2150 for open-end generation.
+/project/sherpa-onnx/csrc/offline-stream.cc:AcceptWaveformImpl:131 Creating a resampler:
+   in_sample_rate: 48000
+   output_sample_rate: 16000
+
+  h1 1 1.53s compris 1.00 211Hz vie 4.2 note 1.40 |  Minuit est cassé.
+h1 hibou prise 1
+Setting `pad_token_id` to `eos_token_id`:2150 for open-end generation.
+/project/sherpa-onnx/csrc/offline-stream.cc:AcceptWaveformImpl:131 Creating a resampler:
+   in_sample_rate: 48000
+   output_sample_rate: 16000
+
+  s2 0 0.85s compris 0.88 345Hz vie 4.9 note 1.88 |  C'est Bipu !
+Setting `pad_token_id` to `eos_token_id`:2150 for open-end generation.
+/project/sherpa-onnx/csrc/offline-stream.cc:AcceptWaveformImpl:131 Creating a resampler:
+   in_sample_rate: 48000
+   output_sample_rate: 16000
+
+  s2 1 0.92s compris 0.80 578Hz vie 3.8 note 1.16 |  Ce bipot !
+s2 souris prise 0
+Setting `pad_token_id` to `eos_token_id`:2150 for open-end generation.
+/project/sherpa-onnx/csrc/offline-stream.cc:AcceptWaveformImpl:131 Creating a resampler:
+   in_sample_rate: 48000
+   output_sample_rate: 16000
+
+  b1 0 1.94s compris 1.00 323Hz vie 5.4 note 2.00 |  Moi, j'ai rien touché !
+Setting `pad_token_id` to `eos_token_id`:2150 for open-end generation.
+/project/sherpa-onnx/csrc/offline-stream.cc:AcceptWaveformImpl:131 Creating a resampler:
+   in_sample_rate: 48000
+   output_sample_rate: 16000
+
+  b1 1 2.53s compris 1.00 361Hz vie 4.5 note 1.90 |  Moi, j'ai rien touché !
+b1 bipo prise 0
+Setting `pad_token_id` to `eos_token_id`:2150 for open-end generation.
+/project/sherpa-onnx/csrc/offline-stream.cc:AcceptWaveformImpl:131 Creating a resampler:
+   in_sample_rate: 48000
+   output_sample_rate: 16000
+
+  h2 0 2.69s compris 1.00 120Hz vie 1.7 note 1.91 |  Sans minuit, pas de nouvelle année.
+Setting `pad_token_id` to `eos_token_id`:2150 for open-end generation.
+/project/sherpa-onnx/csrc/offline-stream.cc:AcceptWaveformImpl:131 Creating a resampler:
+   in_sample_rate: 48000
+   output_sample_rate: 16000
+
+  h2 1 2.84s compris 1.00 230Hz vie 2.8 note 1.27 |  Sans minuit, pas de nouvelle année !
+h2 hibou prise 0
+Setting `pad_token_id` to `eos_token_id`:2150 for open-end generation.
+/project/sherpa-onnx/csrc/offline-stream.cc:AcceptWaveformImpl:131 Creating a resampler:
+   in_sample_rate: 48000
+   output_sample_rate: 16000
+
+  o2 0 2.04s compris 1.00 125Hz vie 4.8 note 1.82 |  Et pas de salade de minuit.
+Setting `pad_token_id` to `eos_token_id`:2150 for open-end generation.
+/project/sherpa-onnx/csrc/offline-stream.cc:AcceptWaveformImpl:131 Creating a resampler:
+   in_sample_rate: 48000
+   output_sample_rate: 16000
+
+  o2 1 2.10s compris 1.00 298Hz vie 3.5 note 0.88 |  Et pas de salade de minuit !
+o2 monstre prise 0
+Setting `pad_token_id` to `eos_token_id`:2150 for open-end generation.
+/project/sherpa-onnx/csrc/offline-stream.cc:AcceptWaveformImpl:131 Creating a resampler:
+   in_sample_rate: 48000
+   output_sample_rate: 16000
+
+  b2 0 1.82s compris 1.00 480Hz vie 3.4 note 1.57 |  Je pousse ! Allez !
+Setting `pad_token_id` to `eos_token_id`:2150 for open-end generation.
+/project/sherpa-onnx/csrc/offline-stream.cc:AcceptWaveformImpl:131 Creating a resampler:
+   in_sample_rate: 48000
+   output_sample_rate: 16000
+
+  b2 1 1.64s compris 1.00 468Hz vie 3.3 note 1.59 |  Je pousse ! Allez !
+b2 bipo prise 1
+Setting `pad_token_id` to `eos_token_id`:2150 for open-end generation.
+/project/sherpa-onnx/csrc/offline-stream.cc:AcceptWaveformImpl:131 Creating a resampler:
+   in_sample_rate: 48000
+   output_sample_rate: 16000
+
+  b3 0 0.92s compris 1.00 464Hz vie 1.9 note 1.56 |  Tu vois ce qui bloque?
+Setting `pad_token_id` to `eos_token_id`:2150 for open-end generation.
+/project/sherpa-onnx/csrc/offline-stream.cc:AcceptWaveformImpl:131 Creating a resampler:
+   in_sample_rate: 48000
+   output_sample_rate: 16000
+
+  b3 1 1.24s compris 0.58 369Hz vie 1.9 note 1.10 |  Tu vois ski-black?
+b3 bipo prise 0
+Setting `pad_token_id` to `eos_token_id`:2150 for open-end generation.
+/project/sherpa-onnx/csrc/offline-stream.cc:AcceptWaveformImpl:131 Creating a resampler:
+   in_sample_rate: 48000
+   output_sample_rate: 16000
+
+  b4 0 1.00s compris 0.61 260Hz vie 4.1 note 1.09 |  Deux guerrières.
+Setting `pad_token_id` to `eos_token_id`:2150 for open-end generation.
+/project/sherpa-onnx/csrc/offline-stream.cc:AcceptWaveformImpl:131 Creating a resampler:
+   in_sample_rate: 48000
+   output_sample_rate: 16000
+
+  b4 1 1.25s compris 0.33 265Hz vie 4.1 note 0.56 |  Tu croyais?
+b4 bipo prise 0
+Setting `pad_token_id` to `eos_token_id`:2150 for open-end generation.
+/project/sherpa-onnx/csrc/offline-stream.cc:AcceptWaveformImpl:131 Creating a resampler:
+   in_sample_rate: 48000
+   output_sample_rate: 16000
+
+  s3 0 1.94s compris 1.00 332Hz vie 1.8 note 1.89 |  Oups, c'était mon goûter.
+Setting `pad_token_id` to `eos_token_id`:2150 for open-end generation.
+/project/sherpa-onnx/csrc/offline-stream.cc:AcceptWaveformImpl:131 Creating a resampler:
+   in_sample_rate: 48000
+   output_sample_rate: 16000
+
+  s3 1 1.93s compris 0.89 308Hz vie 6.3 note 1.87 |  Oups, c'était mon goutte.
+s3 souris prise 0
+Setting `pad_token_id` to `eos_token_id`:2150 for open-end generation.
+/project/sherpa-onnx/csrc/offline-stream.cc:AcceptWaveformImpl:131 Creating a resampler:
+   in_sample_rate: 48000
+   output_sample_rate: 16000
+
+  b5 0 1.00s compris 0.50 178Hz vie 3.2 note 0.46 |  Banane ?
+Setting `pad_token_id` to `eos_token_id`:2150 for open-end generation.
+/project/sherpa-onnx/csrc/offline-stream.cc:AcceptWaveformImpl:131 Creating a resampler:
+   in_sample_rate: 48000
+   output_sample_rate: 16000
+
+  b5 1 0.64s compris 0.35 245Hz vie 2.6 note 0.47 |  Hanna ni...
+b5 bipo prise 1
+Setting `pad_token_id` to `eos_token_id`:2150 for open-end generation.
+/project/sherpa-onnx/csrc/offline-stream.cc:AcceptWaveformImpl:131 Creating a resampler:
+   in_sample_rate: 48000
+   output_sample_rate: 16000
+
+  o3 0 1.39s compris 1.00 274Hz vie 2.0 note 0.93 |  Bonne année !
+Setting `pad_token_id` to `eos_token_id`:2150 for open-end generation.
+/project/sherpa-onnx/csrc/offline-stream.cc:AcceptWaveformImpl:131 Creating a resampler:
+   in_sample_rate: 48000
+   output_sample_rate: 16000
+
+  o3 1 1.15s compris 0.35 356Hz vie 3.9 note -0.44 |  Baraane !
+o3 monstre prise 0
+Setting `pad_token_id` to `eos_token_id`:2150 for open-end generation.
+/project/sherpa-onnx/csrc/offline-stream.cc:AcceptWaveformImpl:131 Creating a resampler:
+   in_sample_rate: 48000
+   output_sample_rate: 16000
+
+  h3 0 2.01s compris 1.00 135Hz vie 3.5 note 1.84 |  Attention, elle rattrape son retard.
+Setting `pad_token_id` to `eos_token_id`:2150 for open-end generation.
+/project/sherpa-onnx/csrc/offline-stream.cc:AcceptWaveformImpl:131 Creating a resampler:
+   in_sample_rate: 48000
+   output_sample_rate: 16000
+
+  h3 1 2.46s compris 1.00 226Hz vie 5.4 note 1.36 |  Attention ! Elle rattrape son retard !
+h3 hibou prise 0
+Setting `pad_token_id` to `eos_token_id`:2150 for open-end generation.
+/project/sherpa-onnx/csrc/offline-stream.cc:AcceptWaveformImpl:131 Creating a resampler:
+   in_sample_rate: 48000
+   output_sample_rate: 16000
+
+  b6 0 2.17s compris 0.96 453Hz vie 5.7 note 1.70 |  Quoi? Déjà Noel?
+Setting `pad_token_id` to `eos_token_id`:2150 for open-end generation.
+/project/sherpa-onnx/csrc/offline-stream.cc:AcceptWaveformImpl:131 Creating a resampler:
+   in_sample_rate: 48000
+   output_sample_rate: 16000
+
+  b6 1 2.18s compris 0.22 271Hz vie 2.9 note 0.33 |  Qu'est ce que tu fais ?
+b6 bipo prise 0
+
+********
+Warning: flash-attn is not installed. Will only run the manual PyTorch version. Please install flash-attn for faster inference.
+********
+ 
+/bin/sh: 1: sox: not found
+SoX could not be found!
+
+    If you do not have SoX, proceed here:
+     - - - http://sox.sourceforge.net/ - - -
+
+    If you do (or think that you should) have SoX, double-check your
+    path variables.
+    
+Fetching 4 files:   0%|          | 0/4 [00:00<?, ?it/s]Fetching 4 files: 100%|██████████| 4/4 [00:00<00:00, 2540.46it/s]
+Setting `pad_token_id` to `eos_token_id`:2150 for open-end generation.
+/project/sherpa-onnx/csrc/offline-stream.cc:AcceptWaveformImpl:131 Creating a resampler:
+   in_sample_rate: 48000
+   output_sample_rate: 16000
+
+  o1 0 2.31s compris 0.67 108Hz vie 8.4 note 1.49 |  pas alors éminué.
+Setting `pad_token_id` to `eos_token_id`:2150 for open-end generation.
+/project/sherpa-onnx/csrc/offline-stream.cc:AcceptWaveformImpl:131 Creating a resampler:
+   in_sample_rate: 48000
+   output_sample_rate: 16000
+
+  o1 1 2.59s compris 0.84 184Hz vie 9.5 note 1.28 |  Bah alors, éminuie !
+Setting `pad_token_id` to `eos_token_id`:2150 for open-end generation.
+/project/sherpa-onnx/csrc/offline-stream.cc:AcceptWaveformImpl:131 Creating a resampler:
+   in_sample_rate: 48000
+   output_sample_rate: 16000
+
+  o1 2 1.87s compris 0.71 192Hz vie 6.5 note 0.98 |  Alors, éminuie !
+o1 monstre prise 0
+Setting `pad_token_id` to `eos_token_id`:2150 for open-end generation.
+/project/sherpa-onnx/csrc/offline-stream.cc:AcceptWaveformImpl:131 Creating a resampler:
+   in_sample_rate: 48000
+   output_sample_rate: 16000
+
+  s2 0 0.97s compris 1.00 255Hz vie 3.1 note 1.65 |  C'est la faute de Bipo.
+Setting `pad_token_id` to `eos_token_id`:2150 for open-end generation.
+/project/sherpa-onnx/csrc/offline-stream.cc:AcceptWaveformImpl:131 Creating a resampler:
+   in_sample_rate: 48000
+   output_sample_rate: 16000
+
+  s2 1 1.36s compris 0.74 542Hz vie 3.6 note 1.11 |  C'est la forme de Pippo !
+Setting `pad_token_id` to `eos_token_id`:2150 for open-end generation.
+/project/sherpa-onnx/csrc/offline-stream.cc:AcceptWaveformImpl:131 Creating a resampler:
+   in_sample_rate: 48000
+   output_sample_rate: 16000
+
+  s2 2 1.26s compris 1.00 265Hz vie 4.7 note 1.74 |  C'est la faute de Bipo.
+s2 souris prise 2
+
+********
+Warning: flash-attn is not installed. Will only run the manual PyTorch version. Please install flash-attn for faster inference.
+********
+ 
+/bin/sh: 1: sox: not found
+SoX could not be found!
+
+    If you do not have SoX, proceed here:
+     - - - http://sox.sourceforge.net/ - - -
+
+    If you do (or think that you should) have SoX, double-check your
+    path variables.
+    
+Fetching 4 files:   0%|          | 0/4 [00:00<?, ?it/s]Fetching 4 files: 100%|██████████| 4/4 [00:00<00:00, 2384.48it/s]
+Setting `pad_token_id` to `eos_token_id`:2150 for open-end generation.
+/project/sherpa-onnx/csrc/offline-stream.cc:AcceptWaveformImpl:131 Creating a resampler:
+   in_sample_rate: 48000
+   output_sample_rate: 16000
+
+  o1 0 1.66s compris 1.00 91Hz vie 9.5 note 1.89 |  Il est où, minuit ?
+Setting `pad_token_id` to `eos_token_id`:2150 for open-end generation.
+/project/sherpa-onnx/csrc/offline-stream.cc:AcceptWaveformImpl:131 Creating a resampler:
+   in_sample_rate: 48000
+   output_sample_rate: 16000
+
+  o1 1 2.37s compris 0.88 93Hz vie 7.2 note 1.81 |  Il est au minuit.
+Setting `pad_token_id` to `eos_token_id`:2150 for open-end generation.
+/project/sherpa-onnx/csrc/offline-stream.cc:AcceptWaveformImpl:131 Creating a resampler:
+   in_sample_rate: 48000
+   output_sample_rate: 16000
+
+  o1 2 1.55s compris 0.81 146Hz vie 2.4 note 1.36 |  Il est humain, Nuit.
+Setting `pad_token_id` to `eos_token_id`:2150 for open-end generation.
+/project/sherpa-onnx/csrc/offline-stream.cc:AcceptWaveformImpl:131 Creating a resampler:
+   in_sample_rate: 48000
+   output_sample_rate: 16000
+
+  o1 3 1.36s compris 0.33 168Hz vie 7.1 note 0.36 |  Il y a eu une vie !
+o1 monstre prise 0
+
+********
+Warning: flash-attn is not installed. Will only run the manual PyTorch version. Please install flash-attn for faster inference.
+********
+ 
+/bin/sh: 1: sox: not found
+SoX could not be found!
+
+    If you do not have SoX, proceed here:
+     - - - http://sox.sourceforge.net/ - - -
+
+    If you do (or think that you should) have SoX, double-check your
+    path variables.
+    
+Fetching 4 files:   0%|          | 0/4 [00:00<?, ?it/s]Fetching 4 files: 100%|██████████| 4/4 [00:00<00:00, 3037.15it/s]
+Setting `pad_token_id` to `eos_token_id`:2150 for open-end generation.
+/project/sherpa-onnx/csrc/offline-stream.cc:AcceptWaveformImpl:131 Creating a resampler:
+   in_sample_rate: 48000
+   output_sample_rate: 16000
+
+  o1 0 1.15s compris 1.00 150Hz vie 12.0 note 1.67 |  Pourquoi ça s'arrête ?
+Setting `pad_token_id` to `eos_token_id`:2150 for open-end generation.
+/project/sherpa-onnx/csrc/offline-stream.cc:AcceptWaveformImpl:131 Creating a resampler:
+   in_sample_rate: 48000
+   output_sample_rate: 16000
+
+  o1 1 1.34s compris 1.00 96Hz vie 12.8 note 1.94 |  Pourquoi ça s'arrête ?
+Setting `pad_token_id` to `eos_token_id`:2150 for open-end generation.
+/project/sherpa-onnx/csrc/offline-stream.cc:AcceptWaveformImpl:131 Creating a resampler:
+   in_sample_rate: 48000
+   output_sample_rate: 16000
+
+  o1 2 0.98s compris 1.00 134Hz vie 3.8 note 1.72 |  Pourquoi ça s'arrête ?
+Setting `pad_token_id` to `eos_token_id`:2150 for open-end generation.
+/project/sherpa-onnx/csrc/offline-stream.cc:AcceptWaveformImpl:131 Creating a resampler:
+   in_sample_rate: 48000
+   output_sample_rate: 16000
+
+  o1 3 1.13s compris 1.00 106Hz vie 14.3 note 2.03 |  Pourquoi ça s'arrête ?
+Setting `pad_token_id` to `eos_token_id`:2150 for open-end generation.
+/project/sherpa-onnx/csrc/offline-stream.cc:AcceptWaveformImpl:131 Creating a resampler:
+   in_sample_rate: 48000
+   output_sample_rate: 16000
+
+  o1 4 1.43s compris 1.00 193Hz vie 1.9 note 1.29 |  Pourquoi ça s'arrête?
+o1 monstre prise 3
+Setting `pad_token_id` to `eos_token_id`:2150 for open-end generation.
+/project/sherpa-onnx/csrc/offline-stream.cc:AcceptWaveformImpl:131 Creating a resampler:
+   in_sample_rate: 48000
+   output_sample_rate: 16000
+
+  b4 0 1.85s compris 1.00 377Hz vie 4.9 note 1.87 |  C'est du fromage!
+Setting `pad_token_id` to `eos_token_id`:2150 for open-end generation.
+/project/sherpa-onnx/csrc/offline-stream.cc:AcceptWaveformImpl:131 Creating a resampler:
+   in_sample_rate: 48000
+   output_sample_rate: 16000
+
+  b4 1 1.72s compris 1.00 390Hz vie 2.4 note 1.76 |  C'est du fromage !
+Setting `pad_token_id` to `eos_token_id`:2150 for open-end generation.
+/project/sherpa-onnx/csrc/offline-stream.cc:AcceptWaveformImpl:131 Creating a resampler:
+   in_sample_rate: 48000
+   output_sample_rate: 16000
+
+  b4 2 1.02s compris 1.00 476Hz vie 3.5 note 1.59 |  C'est du fromage !
+Setting `pad_token_id` to `eos_token_id`:2150 for open-end generation.
+/project/sherpa-onnx/csrc/offline-stream.cc:AcceptWaveformImpl:131 Creating a resampler:
+   in_sample_rate: 48000
+   output_sample_rate: 16000
+
+  b4 3 1.62s compris 1.00 511Hz vie 3.5 note 1.51 |  C'est du fromage !
+Setting `pad_token_id` to `eos_token_id`:2150 for open-end generation.
+/project/sherpa-onnx/csrc/offline-stream.cc:AcceptWaveformImpl:131 Creating a resampler:
+   in_sample_rate: 48000
+   output_sample_rate: 16000
+
+  b4 4 1.06s compris 1.00 384Hz vie 2.7 note 1.78 |  C'est du fromage ?
+b4 bipo prise 0
+Setting `pad_token_id` to `eos_token_id`:2150 for open-end generation.
+/project/sherpa-onnx/csrc/offline-stream.cc:AcceptWaveformImpl:131 Creating a resampler:
+   in_sample_rate: 48000
+   output_sample_rate: 16000
+
+  b5 0 1.37s compris 1.00 421Hz vie 4.9 note 1.75 |  Bonne année tout le monde !
+Setting `pad_token_id` to `eos_token_id`:2150 for open-end generation.
+/project/sherpa-onnx/csrc/offline-stream.cc:AcceptWaveformImpl:131 Creating a resampler:
+   in_sample_rate: 48000
+   output_sample_rate: 16000
+
+  b5 1 2.01s compris 0.10 585Hz vie 4.7 note -0.26 |  Ah, là, là, là, là, là, là, là, là, là
+Setting `pad_token_id` to `eos_token_id`:2150 for open-end generation.
+/project/sherpa-onnx/csrc/offline-stream.cc:AcceptWaveformImpl:131 Creating a resampler:
+   in_sample_rate: 48000
+   output_sample_rate: 16000
+
+  b5 2 1.38s compris 1.00 295Hz vie 4.2 note 1.87 |  Bonne année tout le monde !
+Setting `pad_token_id` to `eos_token_id`:2150 for open-end generation.
+/project/sherpa-onnx/csrc/offline-stream.cc:AcceptWaveformImpl:131 Creating a resampler:
+   in_sample_rate: 48000
+   output_sample_rate: 16000
+
+  b5 3 2.55s compris 1.00 432Hz vie 4.9 note 1.73 |  Bonne année tout le monde !
+Setting `pad_token_id` to `eos_token_id`:2150 for open-end generation.
+/project/sherpa-onnx/csrc/offline-stream.cc:AcceptWaveformImpl:131 Creating a resampler:
+   in_sample_rate: 48000
+   output_sample_rate: 16000
+
+  b5 4 1.46s compris 0.56 453Hz vie 1.6 note 0.85 |  Donne-ne-n'ait-t-tout-le-
+b5 bipo prise 2
