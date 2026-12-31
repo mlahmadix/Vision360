@@ -200,8 +200,9 @@
   "fin": "l'horloge rattrape son retard, toute l'année 2027 défile, retour au compte à rebours (boucle)",
   "statut": "pret",
   "youtube": null,
-  "tiktok": null,
+  "tiktok": "en_cours",
   "suite": "Le bus part sans chauffeur (ép. 10, annoncé à l'écran)",
-  "note": "hors-série demandé par le propriétaire le 31 décembre, en plus de l'épisode du jour ; ne compte pas dans la numérotation : le prochain est l'ép. 10"
+  "note": "hors-série demandé par le propriétaire le 31 décembre, en plus de l'épisode du jour ; ne compte pas dans la numérotation : le prochain est l'ép. 10",
+  "video_url": "https://raw.githubusercontent.com/mlahmadix/Vision360/307f366d022d2866ad777eff36ac2676d2316b0d/videos/bipo-special-nouvel-an-2027.mp4"
  }
 ]
