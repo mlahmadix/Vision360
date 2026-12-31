@@ -13,7 +13,7 @@ Dessins animés courts. Série principale : **Bipo**.
 | 7 | Un pour cent de batterie | 2026-12-29 | Quotidien : Bipo n'a plus que 1 % de batterie et toutes les prises sont occupées | [fichier](videos/bipo-ep07-un-pour-cent-de-batterie.mp4) | [voir](https://www.youtube.com/shorts/s5a62XEnas4) |
 | 8 | Bipo a vidé la cantine | 2026-12-30 | Enquête du quotidien : quarante pizzas ont disparu à la cantine, Bipo est accusé alors qu'il ne mange pas | [fichier](videos/bipo-ep08-bipo-a-vide-la-cantine.mp4) | [voir](https://www.youtube.com/shorts/ulv3MhS4KZE) |
 | 9 | Toute la classe a zéro | 2026-12-31 | Quotidien et enquête : toute la classe a 0/20 sauf Bipo, accusé de tricher, qui doit se justifier avant la sonnerie | [fichier](videos/bipo-ep09-toute-la-classe-a-zero.mp4) | [voir](https://www.youtube.com/shorts/_G9Qzyx-GvM) |
-| Spécial | Bipo a cassé minuit (Nouvel An 2027) | 2026-12-31 | Hors-série du Nouvel An : l'horloge se bloque à une seconde de minuit, Bipo est accusé | [fichier](videos/bipo-special-nouvel-an-2027.mp4) |  |
+| Spécial | Bipo a cassé minuit (Nouvel An 2027) | 2026-12-31 | Hors-série du Nouvel An : l'horloge se bloque à une seconde de minuit, Bipo est accusé | [fichier](videos/bipo-special-nouvel-an-2027.mp4) | [voir](https://www.youtube.com/shorts/s-ZVh_W1yHs) |
 
 Hors série : [Ton frigo à 3h du mat](videos/ton-frigo-a-3h-du-mat.mp4) ([YouTube](https://www.youtube.com/shorts/cKuKHg8unps)), sources dans `autres/frigo`.
 
