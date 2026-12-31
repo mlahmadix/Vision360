@@ -1691,6 +1691,54 @@
 "vues": 12,
 "likes": 1,
 "commentaires": 1
+},
+{
+"releve": "2026-12-31T18:15",
+"plateforme": "youtube",
+"video": "ep7",
+"vues": 3266,
+"likes": 42,
+"commentaires": 7
+},
+{
+"releve": "2026-12-31T18:15",
+"plateforme": "youtube",
+"video": "ep8",
+"vues": 970,
+"likes": 8,
+"commentaires": 1
+},
+{
+"releve": "2026-12-31T18:15",
+"plateforme": "youtube",
+"video": "ep9",
+"vues": 258,
+"likes": 4,
+"commentaires": 1
+},
+{
+"releve": "2026-12-31T18:15",
+"plateforme": "tiktok",
+"video": "ep7",
+"vues": 249,
+"likes": 12,
+"commentaires": 0
+},
+{
+"releve": "2026-12-31T18:15",
+"plateforme": "tiktok",
+"video": "ep8",
+"vues": 691,
+"likes": 9,
+"commentaires": 1
+},
+{
+"releve": "2026-12-31T18:15",
+"plateforme": "tiktok",
+"video": "ep9",
+"vues": 126,
+"likes": 1,
+"commentaires": 1
 }
 ]
 }
