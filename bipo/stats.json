@@ -8,7 +8,8 @@
 "ep5": "2026-12-27T20:32",
 "ep6": "2026-12-28T17:00",
 "ep7": "2026-12-29T18:00",
-"ep8": "2026-12-30T18:00"
+"ep8": "2026-12-30T18:00",
+"ep9": "2026-12-31T18:00"
 },
 "releves": [
 {
@@ -1504,6 +1505,22 @@
 "plateforme": "youtube",
 "video": "ep8",
 "vues": 914,
+"likes": 8,
+"commentaires": 1
+},
+{
+"releve": "2026-12-31T11:47",
+"plateforme": "tiktok",
+"video": "ep7",
+"vues": 245,
+"likes": 12,
+"commentaires": 0
+},
+{
+"releve": "2026-12-31T11:47",
+"plateforme": "tiktok",
+"video": "ep8",
+"vues": 628,
 "likes": 8,
 "commentaires": 1
 }
