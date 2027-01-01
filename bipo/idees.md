@@ -1,12 +1,17 @@
 # Sujets à faire (retirer la ligne une fois l'épisode créé)
 
+## Calendrier (accord de l'utilisateur, 1er janvier 2027)
+- 2 janvier : ép. 11, le café à 1 000 € (à créer). Sa `suite` et son étiquette de fin annoncent « Le wifi est coupé » (épisode spécial du 3 janvier, déjà prêt), PAS l'ép. 12.
+- 3 janvier : spécial « Le wifi est coupé », déjà dans episodes.json. Ne rien créer : statistiques, envoi sur YouTube programmé à 18h, playlist, compte rendu.
+- 4 janvier : ép. 12, lieu gagnant du vote. Compter les votes ce jour-là.
+
 ## Prochain épisode (ép. 11, 2 janvier), annoncé à la fin de l'ép. 10 : à tenir
 - **Bipo commande un café… et reçoit une addition de 1 000 € !** (restaurant ; indice : le monstre, caché sous la table, n'a laissé que la salade). Texte affiché dans l'ép. 10 : « Demain : 1 000 € le café ?! ». Autre couleur dominante que l'orange et le jaune du bus.
 
 ## Vote du public (accord de l'utilisateur, 1er janvier 2027)
 - Le commentaire YouTube de l'ép. 10 demande : piscine ou supermarché ? Le lieu gagnant devient l'ép. 12.
 - Ép. 10 : sa `suite` (ép. 11) ne doit être NI la piscine NI le supermarché, puisque le vote n'est pas fini.
-- Ép. 11 (2 janvier) : compter les votes dans les commentaires de l'ép. 10 (YouTube et TikTok, un par personne, sans ceux de la chaîne) ; annoncer le gagnant comme `suite`, sans citer de pseudo. Égalité ou aucun vote : choisir avec les notes, et ne pas dire que le public a voté.
+- Ép. 12 (4 janvier) : compter les votes dans les commentaires de l'ép. 10 (YouTube et TikTok, un par personne, sans ceux de la chaîne) ; faire l'épisode dans le lieu gagnant, sans citer de pseudo. Égalité ou aucun vote : choisir avec les notes, et ne pas dire que le public a voté.
 - Retirer cette partie une fois l'ép. 12 créé.
 
 ## Notes du 31 décembre (ressemblance + question + vécu + nouveauté, sur 12)
@@ -30,6 +35,5 @@
 - Qui a mis Bipo à l'envers ?
 - Qui se cache dans la photo ?
 - Qui a pris la dernière part de pizza ? (quotidien, partage à quatre)
-- Le wifi est coupé (quotidien, tout le monde panique)
 - Le réveil sonne : « encore cinq minutes » (quotidien)
 - Le téléphone tombe, écran vers le sol (quotidien, suspense)

@@ -16,6 +16,7 @@ Confiance : faible = 1 ou 2 vidéos, moyenne = 3 à 5, forte = 6 et plus.
 - [faible] Spécial Nouvel An (publié à 22h28) : 1 086 vues à 15 h mais 0,6 % de likes, le plus faible. Un décor de fête tard le soir n'apporte pas de bonus visible.
 
 ## Test en cours
+- Spécial wifi (3 janvier) : premier épisode presque muet, 30 s, textes courts à l'écran, nouveau plan toutes les 1 à 2,5 s, gag visuel de pièce en pièce, jauge wifi permanente, double chute. Point commun voulu avec l'ép. 7, le mieux regardé : panne d'appareil + chat. Comparer à l'ép. 7 (36 s) et à l'ép. 10 (37 s) à âge égal : vues à 20 h, likes, part regardée, tenue à 3 s et à 10 s. Si c'est mieux, garder un épisode muet sur trois ; sinon, revenir aux voix. Ne change qu'une chose à la fois ensuite.
 - Ép. 10 : même recette que l'ép. 9 (une image géante, le siège vide) + distance permanente dès 4 s + durée 35 à 38 s. Comparer à l'ép. 9 : tenue à 3 s et à 10 s, puis part regardée.
 - Ép. 7 : nouvelle formule complète à la demande de l'utilisateur (voix expressives, orchestre, catastrophe du quotidien, compte à rebours permanent). Plusieurs changements à la fois : on jugera la formule entière sur 5 épisodes, pas chaque élément.
 

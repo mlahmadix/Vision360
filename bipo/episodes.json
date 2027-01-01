@@ -230,5 +230,29 @@
   "youtube": "G5F2gD5Cqkg",
   "tiktok": "publie",
   "suite": "Bipo commande un café et reçoit une addition de 1 000 € (ép. 11, annoncé à l'écran : « Demain : 1 000 € le café ?! »)"
+ },
+ {
+  "ep": "Spécial wifi",
+  "titre": "Le wifi est coupé",
+  "date": "2027-01-03",
+  "heure": "18:00",
+  "sujet": "Quotidien, comédie presque muette : le film se bloque à 99 % juste avant le nom du coupable, Bipo cherche du réseau dans toute la maison",
+  "lieu": "maison de Bipo, le soir (salon, cuisine, bureau)",
+  "suspects": [
+   "chat"
+  ],
+  "script": "bipo/episodes/special-wifi/tl.py",
+  "video": "videos/bipo-special-le-wifi-est-coupe.mp4",
+  "titre_youtube": "Le film bloque à 99 %… à cause de LUI ! 😱📶 | Bipo #shorts #animation #humour",
+  "description": "Et chez toi, qui fait bugger le wifi ? 👇",
+  "legende_tiktok": "Le film bloque à 99 %… à cause de LUI ! 😱📶 | Bipo #animation #humour\n\nEt chez toi, qui fait bugger le wifi ? 👇",
+  "coupable": "le chat, assis sur la box (et coupable du film)",
+  "indice": "la pastille rouge « 1 » sur la tête de Bipo : une mise à jour en attente, qui se lance au pire moment ; le chat est aussi l'ombre du film",
+  "fin": "Bipo se met à jour pendant la révélation, le chat se rassoit sur la box, Bipo reste bloqué à 99 % (boucle)",
+  "statut": "pret",
+  "youtube": null,
+  "tiktok": null,
+  "suite": "L'ép. 12, le 4 janvier : lieu choisi par le vote piscine / supermarché (voir idees.md). Rien n'est annoncé à l'écran. L'ép. 11 (2 janvier) reste « Bipo commande un café et reçoit une addition de 1 000 € ».",
+  "note": "hors-série demandé par le propriétaire le 1er janvier 2027 et validé pour le 3 janvier à 18h, à la place d'un épisode numéroté ; sans voix, sans repliques.py. Ne compte pas dans la numérotation."
  }
 ]
