@@ -14,6 +14,7 @@ Dessins animés courts. Série principale : **Bipo**.
 | 8 | Bipo a vidé la cantine | 2026-12-30 | Enquête du quotidien : quarante pizzas ont disparu à la cantine, Bipo est accusé alors qu'il ne mange pas | [fichier](videos/bipo-ep08-bipo-a-vide-la-cantine.mp4) | [voir](https://www.youtube.com/shorts/ulv3MhS4KZE) |
 | 9 | Toute la classe a zéro | 2026-12-31 | Quotidien et enquête : toute la classe a 0/20 sauf Bipo, accusé de tricher, qui doit se justifier avant la sonnerie | [fichier](videos/bipo-ep09-toute-la-classe-a-zero.mp4) | [voir](https://www.youtube.com/shorts/_G9Qzyx-GvM) |
 | Spécial | Bipo a cassé minuit (Nouvel An 2027) | 2026-12-31 | Hors-série du Nouvel An : l'horloge se bloque à une seconde de minuit, Bipo est accusé | [fichier](videos/bipo-special-nouvel-an-2027.mp4) | [voir](https://www.youtube.com/shorts/s-ZVh_W1yHs) |
+| 10 | Le bus sans chauffeur | 2027-01-01 | Quotidien et enquête : le bus fonce vers la mare sans chauffeur, Bipo est accusé de l'avoir volé | [fichier](videos/bipo-ep10-le-bus-sans-chauffeur.mp4) |  |
 
 Hors série : [Ton frigo à 3h du mat](videos/ton-frigo-a-3h-du-mat.mp4) ([YouTube](https://www.youtube.com/shorts/cKuKHg8unps)), sources dans `autres/frigo`.
 

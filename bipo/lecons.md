@@ -12,9 +12,11 @@ Confiance : faible = 1 ou 2 vidéos, moyenne = 3 à 5, forte = 6 et plus.
 - [faible] Ép. 7 (quotidien, voix expressives, orchestre, compte à rebours, 18h) : 2 245 vues YouTube à 20 h, presque le double des autres à 24 h, 3 commentaires (dont le nôtre) et le meilleur taux de likes sur TikTok. Garder la formule ; on ne sait pas encore quel changement a compté.
 - [moyenne] Sur TikTok, la plupart des gens partent dans les 3 premières secondes, quel que soit le sujet. Le quotidien (frigo, ép. 7) garde mieux ceux qui restent.
 - [faible] Ép. 8 (cantine) : 955 vues YouTube à 20 h, contre 2 245 pour l'ép. 7 au même âge et 894 pour l'ép. 6 à 21 h ; moins de likes. Sur TikTok, 688 vues (record des dessins animés) mais les gens partent plus vite que devant tous les autres épisodes. Hypothèse : première image trop chargée et pas d'enjeu permanent à l'écran. Donc une seule image géante au départ et un chrono ou une distance toujours visible (ép. 9, puis ép. 10).
+- [faible] Ép. 9 (classe à zéro) : 1 354 vues YouTube à 21 h, mieux que l'ép. 8 au même âge (955), moins que l'ép. 7 (2 245). Sur TikTok, 626 vues et la meilleure tenue de tous les épisodes à 3 s et à 10 s. Une seule image géante au départ + un enjeu permanent : à garder.
+- [faible] Spécial Nouvel An (publié à 22h28) : 1 086 vues à 15 h mais 0,6 % de likes, le plus faible. Un décor de fête tard le soir n'apporte pas de bonus visible.
 
 ## Test en cours
-- Ép. 9 (demande de l'utilisateur) : une seule image géante au départ (0/20), chrono permanent dès 11 s, recadrage toutes les 1 à 2 s au début, abonnement discret écrit et jamais dit. Comparer à l'ép. 7 et à l'ép. 8.
+- Ép. 10 : même recette que l'ép. 9 (une image géante, le siège vide) + distance permanente dès 4 s + durée 35 à 38 s. Comparer à l'ép. 9 : tenue à 3 s et à 10 s, puis part regardée.
 - Ép. 7 : nouvelle formule complète à la demande de l'utilisateur (voix expressives, orchestre, catastrophe du quotidien, compte à rebours permanent). Plusieurs changements à la fois : on jugera la formule entière sur 5 épisodes, pas chaque élément.
 
 - Dès l'ép. 10 (accord de l'utilisateur, 1er janvier 2027) : 35 à 38 s au lieu de 40 à 50, chute vers 30 s. Raison : l'ép. 7, plus court, est mieux regardé jusqu'au bout que l'ép. 9 (confiance faible, 2 vidéos). Comparer la part regardée à celle des ép. 7 et 9.

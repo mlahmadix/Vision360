@@ -204,5 +204,30 @@
   "suite": "Le bus part sans chauffeur (ép. 10, annoncé à l'écran)",
   "note": "hors-série demandé par le propriétaire le 31 décembre, en plus de l'épisode du jour ; ne compte pas dans la numérotation : le prochain est l'ép. 10",
   "video_url": "https://raw.githubusercontent.com/mlahmadix/Vision360/307f366d022d2866ad777eff36ac2676d2316b0d/videos/bipo-special-nouvel-an-2027.mp4"
+ },
+ {
+  "ep": 10,
+  "titre": "Le bus sans chauffeur",
+  "date": "2027-01-01",
+  "heure": "18:00",
+  "sujet": "Quotidien et enquête : le bus fonce vers la mare sans chauffeur, Bipo est accusé de l'avoir volé",
+  "lieu": "bus, au coucher du soleil",
+  "suspects": [
+   "Bipo",
+   "monstre",
+   "le chauffeur (l'ours)"
+  ],
+  "script": "bipo/episodes/ep10/repliques.py",
+  "video": "videos/bipo-ep10-le-bus-sans-chauffeur.mp4",
+  "titre_youtube": "Le bus roule SANS CHAUFFEUR… et on accuse Bipo ! 🚌😱 | Bipo Ép. 10 #shorts #animation #humour",
+  "description": "Tu avais vu l'indice avant la fin ? Et où Bipo doit-il enquêter bientôt : 🏊 piscine ou 🛒 supermarché ? Vote ici 👇\nVoix de synthèse : Qwen3-TTS (IA). Musique : banque de sons FluidR3.",
+  "legende_tiktok": "Le bus roule SANS CHAUFFEUR… et on accuse Bipo ! 🚌😱 | Bipo Ép. 10 #animation #humour\n\nTu avais vu l'indice avant la fin ? Et où Bipo doit-il enquêter bientôt : 🏊 piscine ou 🛒 supermarché ? Vote ici 👇\nVoix de synthèse : Qwen3-TTS (IA). Musique : banque de sons FluidR3.",
+  "coupable": "l'antenne de Bipo, qui commande le bus sans qu'il le sache",
+  "indice": "l'antenne clignote en même temps que les phares et le voyant du tableau de bord",
+  "fin": "Bipo s'éteint, le bus s'arrête à 1 m de la mare ; il se rallume, « On démarre ? », et le bus repart (boucle)",
+  "statut": "pret",
+  "youtube": null,
+  "tiktok": null,
+  "suite": "Bipo commande un café et reçoit une addition de 1 000 € (ép. 11, annoncé à l'écran : « Demain : 1 000 € le café ?! »)"
  }
 ]
