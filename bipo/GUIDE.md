@@ -94,7 +94,7 @@ Varier : lieu, coupable (Bipo pas deux fois de suite), type d'indice (image, son
 ## Fabrication
 1. `bash bipo/setup.sh`
 2. Créer `episodes/epNN` avec 4 fichiers, sur le modèle du dernier épisode (nouvelle histoire, au moins un décor neuf) :
-   - `repliques.py` : L=[(id, personnage, texte, émotion)], DEBIT={id: 1.1}. Puis `python3 ../../voix_expressive.py` en arrière-plan (3 prises par réplique, environ 1 min 30 par réplique). `... id1 id2` refait des répliques, `... choix b1=2` impose une prise. Écrire l'émotion comme à un acteur. Éviter les mots anglais, mal prononcés. En cas de panne : `voix.py` (Piper), et changer alors le crédit dans la description.
+   - `repliques.py` : L=[(id, personnage, texte, émotion)], DEBIT={id: 1.1}. Puis `python3 ../../voix_expressive.py` en arrière-plan (3 prises par réplique, environ 1 min 30 par réplique). `... id1 id2` refait des répliques, `... choix b1=2` impose une prise. Écrire l'émotion comme à un acteur. Éviter les mots anglais, mal prononcés. En cas de panne : ne pas publier avec `voix.py` (Piper) sans demander à l'utilisateur, car la licence de ces voix exige un crédit dans la description.
    - `tl.py` : chronologie et plans. Seule la partie entre `def shot` et `END=` change.
    - `draw.py` : fonction `frame(c,t,kind,name)` avec les plans et les décors propres à l'épisode.
    - `son.py` : musique avec `orchestre.py` (vrais instruments ; `o.n(instrument,note,début,durée,force)`), écrite plan par plan, plus un bruitage pour chaque action visible. Changer mélodie, tempo et instruments. Musique et bruitages baissent sous chaque réplique ; revérifier que les voix restent comprises dans `v/final.wav`.
@@ -105,7 +105,7 @@ Varier : lieu, coupable (Bipo pas deux fois de suite), type d'indice (image, son
 
 ## Textes
 - Titre : question ou catastrophe + emoji + `| Bipo Ép. N #shorts #animation #humour` (100 caractères au plus). Sans #shorts sur TikTok.
-- Description : une phrase d'appel, puis obligatoirement : `Voix de synthèse : Qwen3-TTS (IA). Musique : banque de sons FluidR3.`
+- Description YouTube et légende TikTok, dès l'ép. 11 : une phrase d'appel, rien d'autre. Ne JAMAIS y écrire de ligne sur la voix de synthèse ou la banque de sons (demande de l'utilisateur, 1er janvier 2027), même si les anciens épisodes en ont une.
 - Si `made_for_kids` vaut true dans config.json : remplacer tout appel à commenter par « Dis-le à voix haute ! ».
 
 ## API du moteur (`from moteur import *`)
