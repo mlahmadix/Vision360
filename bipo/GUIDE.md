@@ -6,7 +6,7 @@
 - Regrouper les images de contrôle en une seule planche, 2 contrôles visuels au plus si tout va bien.
 - Pas de recherche web, sauf besoin réel.
 
-Short vertical 1080x1920, 30 i/s, 40 à 50 secondes, moins de 90 Mo, en français, sous-titres intégrés. Public familial : rien de violent, de médical, de politique, aucune vraie personne, marque ou personnage existant. Aucune copie d'une autre chaîne.
+Short vertical 1080x1920, 30 i/s, 35 à 38 secondes, moins de 90 Mo, en français, sous-titres intégrés. Public familial : rien de violent, de médical, de politique, aucune vraie personne, marque ou personnage existant. Aucune copie d'une autre chaîne.
 
 ## Si l'épisode du jour est déjà dans episodes.json
 Il a été préparé d'avance : ne pas le refaire. Faire les statistiques, puis, si `youtube` vaut null et que le statut est "pret", le programmer sur YouTube (étape 5 de la tâche), noter l'identifiant et rendre compte comme d'habitude.
@@ -38,7 +38,7 @@ Windsor.ai publie sur YouTube et TikTok, sauf aux dates listées dans `publicati
 - Lieux que tout le monde connaît : école, cantine, piscine, bus...
 - Dès les premières secondes, une accusation ou une injustice claire ; le titre suit ce modèle : « Bipo a vidé la cantine… mais il ne mange pas ! ».
 - Un vrai indice visible dès la première seconde ET dans chaque plan large. Fausse piste bienvenue. Appel à trouver l'indice avant la fin, puis chute drôle, si possible en boucle.
-- Durée : 40 à 50 secondes, chute, annonce de la suite et boucle comprises (décision de l'utilisateur du 29 décembre, remplace 1 min 10 à 1 min 20). Couper un suspect ou une réplique plutôt que d'accélérer les voix.
+- Durée : 35 à 38 secondes, chute, annonce de la suite et boucle comprises (décision de l'utilisateur du 1er janvier 2027, dès l'ép. 10, remplace 40 à 50 secondes). Chute vers 30 s, puis fin rapide et boucle. Couper un suspect ou une réplique plutôt que d'accélérer les voix.
 - Bipo reste le héros, mais le sujet et le lieu changent à chaque épisode : cantine, école, restaurant, bus, piscine, supermarché... Plus d'épisode sur la Lune pour l'instant.
 - Début (test sur les ép. 8 à 12) : action dès la première image, première phrase de 6 mots au plus, nouveau plan ou geste fort toutes les 1 à 2 s pendant les 3 premières secondes, puis une surprise vers 5 s et une autre vers 10 s.
 - Première image différente de celle de l'épisode précédent : autre lieu, autre couleur dominante, autre cadrage.

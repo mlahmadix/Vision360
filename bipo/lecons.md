@@ -17,7 +17,8 @@ Confiance : faible = 1 ou 2 vidéos, moyenne = 3 à 5, forte = 6 et plus.
 - Ép. 9 (demande de l'utilisateur) : une seule image géante au départ (0/20), chrono permanent dès 11 s, recadrage toutes les 1 à 2 s au début, abonnement discret écrit et jamais dit. Comparer à l'ép. 7 et à l'ép. 8.
 - Ép. 7 : nouvelle formule complète à la demande de l'utilisateur (voix expressives, orchestre, catastrophe du quotidien, compte à rebours permanent). Plusieurs changements à la fois : on jugera la formule entière sur 5 épisodes, pas chaque élément.
 
-- Ép. 8 à 12 : 40 à 50 s, lieu du quotidien, nouveau début (action immédiate, plans courts, surprises vers 5 s et 10 s). Comparer surtout la part de gens encore là à 3 s et à 10 s.
+- Dès l'ép. 10 (accord de l'utilisateur, 1er janvier 2027) : 35 à 38 s au lieu de 40 à 50, chute vers 30 s. Raison : l'ép. 7, plus court, est mieux regardé jusqu'au bout que l'ép. 9 (confiance faible, 2 vidéos). Comparer la part regardée à celle des ép. 7 et 9.
+- Ép. 8 à 12 : lieu du quotidien, nouveau début (action immédiate, plans courts, surprises vers 5 s et 10 s). Comparer surtout la part de gens encore là à 3 s et à 10 s.
 - L'ép. 7 (36 s) sert de point de comparaison court.
 
 ## Tests terminés
