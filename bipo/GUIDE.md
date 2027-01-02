@@ -19,12 +19,22 @@ Windsor.ai publie sur YouTube et TikTok, sauf aux dates listées dans `publicati
 
 ## Qualité d'image (défauts vus dans l'ép. 7, à éviter dès l'ép. 8)
 - Remplir le cadre : personnages grands et centrés ; un élément de décor au premier plan en bas (table, plateau, sac) au lieu d'un sol vide. Rien d'important sous y=1560.
-- Décor riche et lisible : au moins 5 objets propres au lieu, 3 profondeurs (fond, milieu, premier plan), une source de lumière visible.
+- Décor lisible avant d'être riche : fond simple pendant les 5 premières secondes, puis 3 à 5 objets propres au lieu, jamais en concurrence avec l'action (remplace « au moins 5 objets », 2 janvier 2027) ; 3 profondeurs (fond, milieu, premier plan), une source de lumière visible.
 - Volume : ombre au sol et sur un côté des personnages, reflet léger de l'autre.
 - Rien ne se chevauche par erreur : compteurs, badges et textes sur un fond calme, jamais sur une fenêtre, un tableau ou un autre texte. Aucun personnage coupé, sauf entrée ou sortie voulue.
 - Effets complets : les rayons et halos vont jusqu'au bord de l'image ou s'effacent en douceur. Pas de papier ou panneau vide sans raison.
 - Pas deux plans de suite avec la même pose ; mouvements avec élan et petit rebond.
 - Contrôle : une image par plan, relue avec cette liste avant le rendu final.
+
+## Début épuré (utilisateur, 2 janvier 2027 : prime sur tout le reste, dès l'ép. 11)
+Ne pas refaire l'erreur de l'ép. 10 : images chargées, personnages minuscules, dispute avant le danger.
+1. **0 s** : UN seul objet géant (environ la moitié de l'image) et au plus UN visage, grand et expressif. Fond simple, presque uni. Aucun groupe de personnages, aucun petit détail utile. Ép. 11 : l'addition « 1 000 € » et Bipo choqué.
+2. **Avant 2 s** : le problème est dit ET montré.
+3. **Dès 2 s** : l'enjeu chiffré (compteur, jauge, distance) est à l'écran et y reste.
+4. **De 0 à 5 s** : deux personnages au plus. L'accusation vient après le problème, jamais à sa place.
+5. **Ensuite** : une seule action importante par plan, deux personnages à la fois sauf gag de groupe, un seul texte en plus du sous-titre et du compteur.
+Contrôle obligatoire avant le rendu : réduire les images de 0 s, 1 s, 2 s et 4 s à 200 px de large. Si l'on ne comprend pas le problème en un coup d'œil et sans le son, enlever des éléments et recommencer.
+L'indice reste visible dès le début, mais il fait partie de l'objet ou du personnage principal : ne pas ajouter d'objet pour lui.
 
 ## Les 6 règles de chaque épisode (utilisateur, 31 décembre 2026 : priment sur tout le reste, dès l'ép. 10)
 1. Accroche spectaculaire dès la première seconde : une seule image géante, comprise sans le son (modèle : le tampon 0/20 de l'ép. 9).
